@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T06:35:59",
+  "generatedAt": "2026-12-19T12:56:43",
   "fx": {
     "usdinr": 92.31
   },
@@ -179,7 +179,7 @@
       "qty": 15.0,
       "priceUsd": 148.74,
       "changePct": -0.00026885334050270226,
-      "low52": 98.167,
+      "low52": 100.37,
       "high52": 218.65,
       "valueInr": 205952.84100000004,
       "analyst": null,
@@ -332,7 +332,7 @@
       "qty": 0.0,
       "priceUsd": 1434.43,
       "changePct": 0.02738146397364276,
-      "low52": 1042.56,
+      "low52": 1050.0,
       "high52": 1999.96,
       "valueInr": 0.0,
       "analyst": null,
@@ -417,18 +417,18 @@
     {
       "symbol": "BTC",
       "qty": 0.10811828,
-      "priceUsd": 46945,
-      "changePct": 0.04402737772303697,
-      "valueInr": 468529.80414612597,
+      "priceUsd": 47103,
+      "changePct": 0.059918729802790845,
+      "valueInr": 470106.70709756046,
       "low52": 43042.39,
       "high52": 96898.76
     },
     {
       "symbol": "ETH",
       "qty": 0.96192,
-      "priceUsd": 1563.61,
-      "changePct": 0.09144867928549359,
-      "valueInr": 138840.492267072,
+      "priceUsd": 1560.87,
+      "changePct": 0.08646284943031404,
+      "valueInr": 138597.19441862399,
       "low52": 1328.51,
       "high52": 3351.82
     }
@@ -470,13 +470,13 @@
     "debt": 2908574.0,
     "indianEquity": 1195000.0,
     "foreignEquity": 7615676.541,
-    "crypto": 607370.296413198
+    "crypto": 608703.9015161844
   },
   "netWorth": {
-    "husband": 13850503.527413197,
-    "husbandExPensionEmergency": 12326620.837413197,
+    "husband": 13851837.132516183,
+    "husbandExPensionEmergency": 12327954.442516183,
     "wifeCached": 2094570.9164794413,
-    "combined": 15945074.44389264
+    "combined": 15946408.048995625
   },
   "monthlySavings": {
     "sb": 257500.0,
@@ -630,7 +630,7 @@
   "assumptions": {
     "inflation": 0.06,
     "savingsGrowthYoY": 0.1,
-    "blendedPortfolioReturn": 0.10205674173830127,
+    "blendedPortfolioReturn": 0.10206617136325077,
     "assetReturns": {
       "emergency": 0.035,
       "pension": 0.085,
@@ -653,104 +653,104 @@
     ],
     "scenario1": [
       {
-        "nominal": 19569074.44389264,
-        "real": 18461390.984804377
+        "nominal": 19570408.048995625,
+        "real": 18462649.10282606
       },
       {
-        "nominal": 26817074.44389264,
-        "real": 22516132.817605
+        "nominal": 26818408.048995625,
+        "real": 22517252.538165417
       },
       {
-        "nominal": 34065074.44389264,
-        "real": 25455405.28748943
+        "nominal": 34066408.04899563,
+        "real": 25456401.834802013
       },
       {
-        "nominal": 52185074.44389264,
-        "real": 29139873.002396252
+        "nominal": 52186408.04899563,
+        "real": 29140617.680520225
       },
       {
-        "nominal": 70305074.44389264,
-        "real": 29335851.15784756
+        "nominal": 70306408.04899563,
+        "real": 29336407.624661855
       },
       {
-        "nominal": 88425074.44389264,
-        "real": 27571356.186859615
+        "nominal": 88426408.04899563,
+        "real": 27571772.011234526
       },
       {
-        "nominal": 106545074.44389264,
-        "real": 24824856.432362556
+        "nominal": 106546408.04899563,
+        "real": 24825167.160525184
       },
       {
-        "nominal": 124665074.44389264,
-        "real": 21705452.43141012
+        "nominal": 124666408.04899563,
+        "real": 21705684.625569183
       }
     ],
     "scenario2": [
       {
-        "nominal": 21449110.353225395,
-        "real": 20235009.76719377
+        "nominal": 21450768.239086762,
+        "real": 20236573.810459208
       },
       {
-        "nominal": 34286436.30015328,
-        "real": 28787553.064067382
+        "nominal": 34289033.62610442,
+        "real": 28789733.82902028
       },
       {
-        "nominal": 50017029.466702126,
-        "real": 37375634.05147556
+        "nominal": 50021072.152623676,
+        "real": 37378654.98157077
       },
       {
-        "nominal": 106650526.70326927,
-        "real": 59553097.06635187
+        "nominal": 106661720.26832277,
+        "real": 59559347.4946128
       },
       {
-        "nominal": 200785219.21202302,
-        "real": 83780656.6893036
+        "nominal": 200812700.28120756,
+        "real": 83792123.57930596
       },
       {
-        "nominal": 357253400.8731764,
-        "real": 111393299.08838555
+        "nominal": 357315271.0017866,
+        "real": 111412590.48693925
       },
       {
-        "nominal": 617330649.9710162,
-        "real": 143837196.01132628
+        "nominal": 617461842.3789291,
+        "real": 143867763.66270253
       },
       {
-        "nominal": 1049624134.6922805,
-        "real": 182750195.4982342
+        "nominal": 1049890768.5472562,
+        "real": 182796619.15362924
       }
     ],
     "scenario3": [
       {
-        "nominal": 21449110.353225373,
-        "real": 20235009.767193746
+        "nominal": 21450768.239086807,
+        "real": 20236573.810459252
       },
       {
-        "nominal": 35504576.06129082,
-        "real": 29810326.696946826
+        "nominal": 35507182.63481847,
+        "real": 29812515.22634328
       },
       {
-        "nominal": 54664321.40509642,
-        "real": 40848360.93413524
+        "nominal": 54668430.11702923,
+        "real": 40851431.202706985
       },
       {
-        "nominal": 136214899.83681485,
-        "real": 76061688.60689336
+        "nominal": 136227028.88595673,
+        "real": 76068461.40458313
       },
       {
-        "nominal": 299454756.6379468,
-        "real": 124952007.21607937
+        "nominal": 299487196.6356742,
+        "real": 124965543.29370135
       },
       {
-        "nominal": 615380559.4331958,
-        "real": 191878567.2650734
+        "nominal": 615460480.3611743,
+        "real": 191903486.9881942
       },
       {
-        "nominal": 1212321263.9826264,
-        "real": 282469194.23870325
+        "nominal": 1212506325.421117,
+        "real": 282512313.30043066
       },
       {
-        "nominal": 2320202605.4441195,
-        "real": 403970779.3730704
+        "nominal": 2320611506.005731,
+        "real": 404041973.10338205
       }
     ]
   },
@@ -763,10 +763,10 @@
     ]
   },
   "insights": [
-    "Combined household net worth is ~\u20b915,945,074, growing by ~\u20b9302,000/month.",
+    "Combined household net worth is ~\u20b915,946,408, growing by ~\u20b9302,000/month.",
     "Foreign equity is 55.0% of Husband's tracked portfolio, mostly MSFT stock/ESPP/ESOP.",
     "Household savings rate is 57.0% of combined income \u2014 excellent.",
-    "At a blended optimistic portfolio return of 10.2% (vs 6% inflation), disciplined investing plus a 10% YoY savings step-up could grow real net worth to ~\u20b9403,970,779 in 30 years (today's money).",
+    "At a blended optimistic portfolio return of 10.2% (vs 6% inflation), disciplined investing plus a 10% YoY savings step-up could grow real net worth to ~\u20b9404,041,973 in 30 years (today's money).",
     "Emergency fund covers ~4.6 months of household living expenses \u2014 consider topping up toward the standard 6-month cushion."
   ],
   "history": {
@@ -9664,7 +9664,7 @@
         43997.73,
         44773.93,
         45715.36,
-        46948.06
+        47105.03
       ]
     },
     "ETH": {
@@ -10402,7 +10402,7 @@
         1359.26,
         1435.5,
         1514.81,
-        1563.61
+        1560.94
       ]
     }
   },
@@ -11935,12 +11935,12 @@
   "marketStatus": {
     "status": "closed",
     "label": "Market Closed (Weekend)",
-    "etTime": "2026-12-19 01:20 ET",
-    "istTime": "2026-12-19 11:50 IST",
+    "etTime": "2026-12-19 07:41 ET",
+    "istTime": "2026-12-19 18:11 IST",
     "india": {
       "status": "closed",
       "label": "Offline (Weekend)",
-      "istTime": "2026-12-19 11:50 IST"
+      "istTime": "2026-12-19 18:11 IST"
     }
   },
   "watchlist": [
@@ -12149,7 +12149,7 @@
       "isEtf": true,
       "priceUsd": 148.74,
       "changePct": -0.00026885334050270226,
-      "low52": 98.167,
+      "low52": 100.37,
       "high52": 218.65,
       "analyst": null,
       "dividend": null,
@@ -12203,7 +12203,7 @@
       "isEtf": false,
       "priceUsd": 355.06,
       "changePct": -0.005629148346262612,
-      "low52": 286.38,
+      "low52": 291.21,
       "high52": 487.47,
       "analyst": null,
       "dividend": null,
@@ -12222,7 +12222,7 @@
       "isEtf": false,
       "priceUsd": 806.37,
       "changePct": -0.062153266419325136,
-      "low52": 251.75,
+      "low52": 268.29,
       "high52": 1255.0,
       "analyst": null,
       "dividend": null,
@@ -12241,7 +12241,7 @@
       "isEtf": false,
       "priceUsd": 92.32,
       "changePct": -0.043811496633868505,
-      "low52": 27.625,
+      "low52": 28.325,
       "high52": 294.299,
       "analyst": null,
       "dividend": null,
@@ -12678,7 +12678,7 @@
       "isEtf": false,
       "priceUsd": 1434.43,
       "changePct": 0.02738146397364276,
-      "low52": 1042.56,
+      "low52": 1050.0,
       "high52": 1999.96,
       "analyst": null,
       "dividend": null,
@@ -36059,7 +36059,7 @@
       "name": "Nikkei 225",
       "price": 60482.35,
       "changePct": 0.01198591172238394,
-      "low52": 49257.15,
+      "low52": 49982.2,
       "high52": 72831.73
     },
     {
@@ -41885,20 +41885,20 @@
       {
         "title": "Trump says he would like to fire Federal Reserve governor Lisa Cook - The Washington Post",
         "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQ1ZfRVdqdmhwNTMwS3BsdWNYMGtyT0laN2MwX1p5b1RaWUlHQjJHSGlkeXZCeTFPVTVxWnJmV05CZURlSllNc3JrQjgzS3daTkc2cUE5cUU0Z3ZsOFpPeUJJYjQ4RFgzemYzRGpoeWo2UzNzNTRUZ2xjazgtYjJubWgtc2ROa2lscmFGM1Y2Nlo4RnM3NE1INTYyLXJJWlN2YnRmXzdkcHdFLXNyZFVQM3dTaGdtSG8?oc=5",
-        "pubDate": "Sat, 19 Dec 2026 05:32:18 GMT",
+        "pubDate": "Sat, 19 Dec 2026 07:06:28 GMT",
         "source": "The Washington Post"
-      },
-      {
-        "title": "The Federal Reserve Act of 1913: A milestone in building the world\u2019s best financial system - George W. Bush Presidential Center",
-        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNa3FhREg5amNlTmx6SkdVcmU5MTRhNTVYdlVtVklZbEdPcnlUMy1xd1A0TGc5Y21CdTlId01ra2xnUmxTc1NHZ3dCeWR1WjJkZlB4Q0hWRUNhanBPZXBVOEl0RHY3MWVwWUVFUnduUUJ3WDlIdkJGZVIyVlNRQWlWSEVIcFA1VlM4a2NhM3FZRG9IR2dVVGpuZTYzZURiLXlLaExsTEVVc3UyRmpUbU5GR1pnNWVEdUczcU80SGZ5d2JYUkdoWTg4?oc=5",
-        "pubDate": "Fri, 18 Dec 2026 20:12:34 GMT",
-        "source": "George W. Bush Presidential Center"
       },
       {
         "title": "Introductory remarks by Vice Chair for Supervision Bowman at the Financial Stability Board virtual outreach event on the consultation report for regulatory and supervisory modernisation - Federal Reserve (.gov)",
         "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9wMWdOQllCa0xRd25tVGJpUDgxTXdfcjhOQWhGMzNyME05MWdIcXE2bUVIX1JZUHJmT041TzBJU2t5T3dYclU0RmtPYXpTQlRTc2VxY1NUbXl1aDhRQjBzd0JaSVAzNWRDNXZVamJaMzYzMjFxamln?oc=5",
         "pubDate": "Tue, 15 Dec 2026 12:00:55 GMT",
         "source": "Federal Reserve (.gov)"
+      },
+      {
+        "title": "The Federal Reserve Act of 1913: A milestone in building the world\u2019s best financial system - George W. Bush Presidential Center",
+        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNa3FhREg5amNlTmx6SkdVcmU5MTRhNTVYdlVtVklZbEdPcnlUMy1xd1A0TGc5Y21CdTlId01ra2xnUmxTc1NHZ3dCeWR1WjJkZlB4Q0hWRUNhanBPZXBVOEl0RHY3MWVwWUVFUnduUUJ3WDlIdkJGZVIyVlNRQWlWSEVIcFA1VlM4a2NhM3FZRG9IR2dVVGpuZTYzZURiLXlLaExsTEVVc3UyRmpUbU5GR1pnNWVEdUczcU80SGZ5d2JYUkdoWTg4?oc=5",
+        "pubDate": "Fri, 18 Dec 2026 20:12:34 GMT",
+        "source": "George W. Bush Presidential Center"
       },
       {
         "title": "The Federal Reserve Moves To Restore Regulatory Tailoring - The American Action Forum",
@@ -41913,40 +41913,28 @@
         "source": "CNBC"
       },
       {
-        "title": "Trump says he wants Fed's Cook out, as Hassett prepares report - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYnVrNmZCS2hUWkhvN2NvWWtRdWtkeFNMS3dXR0k2WW9OOEdYc3hWOWU2Q3NIaWJwZHllMWJ5QlY2bnl1RGtpZ3lwSXhldU9DWjBhTzJqaENEN2lWaFBTdEpsV0hwQnlTcC1ZT180NkFaVDlacEh2TTJsemFILUpnMFlNMXJISUl0czZEYVp6Z01FSjdtdzFZQ3VQSm9hZkUtelFDeUZ1QQ?oc=5",
-        "pubDate": "Fri, 18 Dec 2026 22:54:46 GMT",
+        "title": "Wall St Week: Ahead Inflation data headlines holiday-shortened week as investors hope for Santa rally - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNT0RiNWJzV0d5OTNlMF9sUGdnb0ppcEhNS2Jad0FOS2VTbUM4WjJUOWNzSWh5bmRkRW5vWFBnbjNzc1hsUTVKeEFieXVTalAwOHg5MkJvVUZXNmJtUERRMWh5R21KaWpMOFJfckp6TXVoeld5RklER1U1eExNTWtmN2FvZFFPblE0TWlqdnJrS2hDcGl4TVFUek5td0tKUWxCYUY5a1NQS0JWUF9mcURKNHo2SXE3dG9KSWVVazVR?oc=5",
+        "pubDate": "Sat, 19 Dec 2026 02:21:46 GMT",
         "source": "Reuters"
       },
       {
-        "title": "Federal Reserve Bank of Atlanta at risk of losing vote on interest rates - 95.5 WSB",
-        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUm53c0Q4VHBtQWMtbmQ0OTUybk80U1Y3dGZXLWFIVnRpajZFa0d6WnVQWHlyQ3A0dUxtSFBKVG1BLVFVUDNJVG1uWF9na1Rtb1B4Q1h3QWY5aXBDbWJBd0tsbl9zUURuQkxEa1VqMko1UWhzTXpOVWJHbTg4bV93SWRIUHhfTWdZcXRVeks5bGFDcjgzUXNpeEpEUnpDREJlLVhRNUJPaDZxcklKLTFPZHRSVlN5NndZWmNYVjRjZVHSAdQBQVVfeXFMUFZpZUcwOVpjbmNZMFZibkdYc0RTdmZjNmZCNHd2UnE1cEFNcHNQVmR3eGlvUGlKVXRkMHNHZEx0Z1FXaklIOWhqaEk2Q3JfaVFOUEdiY2ZxTzRyQXc5OXVneUxUS0NOYkFZQ1BPN3hJRl9CUmlRdmVmQU4zNVZaVm9pVW5oNUtDX3lkVVF6Rkh5LW9fZWROUGoyaWdOYWQ3OER1Y0I2Ry10Q0hHbU9LdGZGLXIycmJLdV9jcVhoMHZ1a0VpUXVmamZtTHFOMjROcmVxaGg?oc=5",
-        "pubDate": "Fri, 18 Dec 2026 16:19:33 GMT",
-        "source": "95.5 WSB"
-      },
-      {
-        "title": "FEDERAL RESERVE BOARD INVITES COMMENT ON PROPOSAL TO UPDATE MORE THAN 20 FIXED-DOLLAR THRESHOLDS ACROSS ITS BANKING REGULATIONS TO REFLECT CHANGES IN THE ECONOMY - InsuranceNewsNet",
-        "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOdUNoblNlRUI0ZE5sRXgxX0Vvb1ZHNnc3dWN4VVhjQVFMTUIwVW91MUxnRklURG1Jc2FZTGM3RlQ0V2dBOWJzMnotOFNXZEVNNGNIRG1PdzJwZDlpLXN5UEVja2tPcFF3cm5SeTZnTTZOX3Bqanc2XzluMHVZZ3p3bjNaMjJSVE9jSWFaVHFLOFRlU0QwWnJqQWRaVXg2OG5qOHktNkVRLU83amFaWmp0SnlLc2xFVFZZbUgzRmk1SkZGanViNEpPcnF5Skhfcnd2c3FJRUswVUtrMmJnTUl2RGxBemFSM0pSZnhkblUyTTBSQ3QzNlRHR1hwQnBEaGJ5LUwwell6VVE4M0FKZGNfNVJvZzUtRzNybm1Lc19lbjI5VWNaWkE?oc=5",
-        "pubDate": "Fri, 18 Dec 2026 16:33:12 GMT",
-        "source": "InsuranceNewsNet"
-      },
-      {
-        "title": "An Independent Federal Reserve Still Needs Accountability - National Review",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPX2t1aHN6S1ZiTFEzcHJST0Q5ZU5MWHc3dW1RMTRJSkNyNHA0c2I0eXFPYWlSSGNBUHBOYi1xVF9YaHBTcDk4VDNfV1UyRkpnbll0WWtGbjdWcXcyQ21acXNJWWZEVjA0X3RBMlI3ak1idGVFQ3lURDJnNzBoZ21SR2RtWWx2TW85ZnlJNHNLOEk4M0FxQWxpU2ZqcFU?oc=5",
-        "pubDate": "Fri, 18 Dec 2026 11:00:00 GMT",
-        "source": "National Review"
-      },
-      {
-        "title": "The Fed\u2019s Dot Plot Muddles the Message on Inflation - Bloomberg",
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQN2hsYWVKSEdGOW9xMjg2Wm9jQWVncEw1X21pcUVkU0NmU3VtZGdPQkRoOHVsWUEwckhpMjFQcWFnbkFvT2dsdU41M2RRZjdjRzF3ZkNoeHpLOGgxWWxXcUNFb1BReS1DTzhTM3F6VHNXNTVRelRhRnJXSnZ1S2trbTQ0Ym5IN3hOUHZMRnBZbjAzR0p1b24wTW1CMFVXX1JyanRSTmJvYVFyNEtDV2ZGcTJSVQ?oc=5",
-        "pubDate": "Fri, 18 Dec 2026 11:00:12 GMT",
-        "source": "Bloomberg"
+        "title": "US cuts access to billions of dollars in foreign reserves of African nation sitting on 48 billion barrels of oil - Business Insider Africa",
+        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNRFV2SDJvaFhmc3NfSm9JZVJ3M0c2ZU1qZXRxYmRtOGYzSExGU1FCZGV0d2xGemhFLWJEZ2xTUHhDdlNCMFlwTF9SY3hpSjhBSkkxRWdTNnJ1aDlCeHlvZm1rVEN3MDFjTG1IR3BuZDZGS1dHMmtTZzkxRExLam96SnZaVDZ0ZDc1enpzWl9pWVJoXzkxN1ZIZXJQOWRMU0ZndzFPcVBuVjNWNk93dGFjY1NFYzdMZlhudmJPd2NvcDdVX3IwNjFland5a2trRFdxTnpqN2VTbw?oc=5",
+        "pubDate": "Sat, 19 Dec 2026 11:08:44 GMT",
+        "source": "Business Insider Africa"
       },
       {
         "title": "Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump\u2019s pressure - AP News",
         "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMHJGODlsSE4xOHZmVGRKVzEyODYxNTY1VmhhV2Z0ZDFOcGFDeGpxcnU1V0hEUmFESHViX0FFcjRjUDNKSlBPSlR1ZFctekFUcU5RS3IwZmZGdFlOeWNidC1BVFJTTVd4eEtPRm03WExzWWFMZkt6ZFRSWDhfUE1mMGtBTHRGNnlTaXhGZXVITEVVcnZfT2NVTzZNX0F2UQ?oc=5",
         "pubDate": "Wed, 09 Dec 2026 08:00:00 GMT",
         "source": "AP News"
+      },
+      {
+        "title": "Federal Reserve Bank of Atlanta at risk of losing vote on interest rates - 95.5 WSB",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUm53c0Q4VHBtQWMtbmQ0OTUybk80U1Y3dGZXLWFIVnRpajZFa0d6WnVQWHlyQ3A0dUxtSFBKVG1BLVFVUDNJVG1uWF9na1Rtb1B4Q1h3QWY5aXBDbWJBd0tsbl9zUURuQkxEa1VqMko1UWhzTXpOVWJHbTg4bV93SWRIUHhfTWdZcXRVeks5bGFDcjgzUXNpeEpEUnpDREJlLVhRNUJPaDZxcklKLTFPZHRSVlN5NndZWmNYVjRjZVHSAdQBQVVfeXFMUFZpZUcwOVpjbmNZMFZibkdYc0RTdmZjNmZCNHd2UnE1cEFNcHNQVmR3eGlvUGlKVXRkMHNHZEx0Z1FXaklIOWhqaEk2Q3JfaVFOUEdiY2ZxTzRyQXc5OXVneUxUS0NOYkFZQ1BPN3hJRl9CUmlRdmVmQU4zNVZaVm9pVW5oNUtDX3lkVVF6Rkh5LW9fZWROUGoyaWdOYWQ3OER1Y0I2Ry10Q0hHbU9LdGZGLXIycmJLdV9jcVhoMHZ1a0VpUXVmamZtTHFOMjROcmVxaGg?oc=5",
+        "pubDate": "Fri, 18 Dec 2026 16:19:33 GMT",
+        "source": "95.5 WSB"
       },
       {
         "title": "Steady Growth in Farm Debt at Agricultural Banks - Kansas City Fed",
@@ -41961,33 +41949,33 @@
         "source": "NBC News"
       },
       {
-        "title": "Fed policy allowed staffers to download \u2018high-risk\u2019 apps to work devices - FedScoop",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8tdE9LQlRWX1FzMTd2ZzFRWlpTdWs5ZGhUamhQcjNzR3h5RzIyTGZxYU1lZGlYN3RKQ1h6Z3NjelBEb3NZQjlWZWY2Q0NxOURMQlJ2eEZTY19tMHJkQndxTk0tWHR4cFdMTWlGT2VDcjJhc0lQNGc?oc=5",
-        "pubDate": "Fri, 18 Dec 2026 21:49:01 GMT",
-        "source": "FedScoop"
+        "title": "FEDERAL RESERVE BOARD INVITES COMMENT ON PROPOSAL TO UPDATE MORE THAN 20 FIXED-DOLLAR THRESHOLDS ACROSS ITS BANKING REGULATIONS TO REFLECT CHANGES IN THE ECONOMY - InsuranceNewsNet",
+        "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOdUNoblNlRUI0ZE5sRXgxX0Vvb1ZHNnc3dWN4VVhjQVFMTUIwVW91MUxnRklURG1Jc2FZTGM3RlQ0V2dBOWJzMnotOFNXZEVNNGNIRG1PdzJwZDlpLXN5UEVja2tPcFF3cm5SeTZnTTZOX3Bqanc2XzluMHVZZ3p3bjNaMjJSVE9jSWFaVHFLOFRlU0QwWnJqQWRaVXg2OG5qOHktNkVRLU83amFaWmp0SnlLc2xFVFZZbUgzRmk1SkZGanViNEpPcnF5Skhfcnd2c3FJRUswVUtrMmJnTUl2RGxBemFSM0pSZnhkblUyTTBSQ3QzNlRHR1hwQnBEaGJ5LUwwell6VVE4M0FKZGNfNVJvZzUtRzNybm1Lc19lbjI5VWNaWkE?oc=5",
+        "pubDate": "Fri, 18 Dec 2026 16:33:12 GMT",
+        "source": "InsuranceNewsNet"
       },
       {
-        "title": "Libya faces import-financing squeeze after US suspends central bank transfers - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQjg5Z3dGWW5rVFhRRFB2SUtWU2dSb2tiNllWNms0bTZHbGVlYjQzXy1YWm5UUE0tT3A5UDJiNkEtMDlOclJZYUtxQUtWdzNpWHZaRWpWRmM1TUVFbm1hSjNSOVB5YmQ5ak0zVElBQXFzcGpKYlBfMWdXc0o4bzVFVldVWW1BRjNyRFpwdHRIYlEzTW9ZY2VSSjd0elV5b200STU1bzN6UURGaDJJTEdVaDdMMWdrc3pIbnJFcWhndEtuTGpQ?oc=5",
-        "pubDate": "Fri, 18 Dec 2026 15:06:36 GMT",
-        "source": "Reuters"
+        "title": "New York Federal Reserve president forecasts more rate hikes in 2027 - The Hill",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUHVNelo1UmRFOC1lSzJ2VG4ybU1hYUxnX3huX21KbDJLUENQMzBKN1VsMmNyb3RmT05jMmR0SDh3V1dKUmtGNlJiNlhJWjlIY0xkbVVoY2drWUNJaUJ3Uk1QZzhqUGotMXFRLUdYek00cUZ2NjZMX2tPdGdKUVVOR21fLW7SAYoBQVVfeXFMTWRqeVlXb3h0T3IwejZvZ1ZjSG9aWXdHZkI0cElETlk2c1BsbUNXRGF2X28wbzBXdmp4WE0xdGtFWXBEVEdaNjdEcWlfNG9nelg1bUtkVF9TYXFMSlJPamthRHIyUGhlU19YeV83a3VfYUdpZ2pnS2NyVE1OSi1IWW5zWGtRUm5oM193?oc=5",
+        "pubDate": "Tue, 15 Dec 2026 21:02:00 GMT",
+        "source": "The Hill"
       },
       {
-        "title": "Wall St Week: Ahead Inflation data headlines holiday-shortened week as investors hope for Santa rally - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNT0RiNWJzV0d5OTNlMF9sUGdnb0ppcEhNS2Jad0FOS2VTbUM4WjJUOWNzSWh5bmRkRW5vWFBnbjNzc1hsUTVKeEFieXVTalAwOHg5MkJvVUZXNmJtUERRMWh5R21KaWpMOFJfckp6TXVoeld5RklER1U1eExNTWtmN2FvZFFPblE0TWlqdnJrS2hDcGl4TVFUek5td0tKUWxCYUY5a1NQS0JWUF9mcURKNHo2SXE3dG9KSWVVazVR?oc=5",
-        "pubDate": "Sat, 19 Dec 2026 02:21:46 GMT",
-        "source": "Reuters"
+        "title": "Fed raises interest rates for second time in 2026, signals two more in 2027 - U.S. Bank",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRHE2X3NqMTh3SDJDcXAyMlBMcE96b2xIc3BBSTJvNXA1WFZuSHlpanRkMnlJdjNYZUdONHVqT3g5VXZONm02UGRzTjVLSU11bldvdHktMjVOVHBrdnYya3RCS0c1TFp1Zl9lX1dDQUhaTTVMM2wzeFlvNGFYNktiVEl2dk50aWhUU3diQUFYaVh1OXpQRnZPdDN5LTdycndSRDVOdw?oc=5",
+        "pubDate": "Wed, 09 Dec 2026 08:00:00 GMT",
+        "source": "U.S. Bank"
+      },
+      {
+        "title": "The Federal Reserve Plans to Hike Interest Rates Again. What Does That Mean for the Crypto Market in 2027? - The Motley Fool",
+        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNQk9ZRkF3aDNUbXI1OHFPQ3BSei1NNlRfT3BDQzNVeHFDV0ZpZXdBYi1lZExLY0RCVGM5S053NGZtb2lKcmxZMXdrNFEtcmgwb3RFTUsxVXBPVEI0U0pxWGpicWh1c3V2UXVabXVpTlI1VHR1U0JGdW5feGNhbWpfaUxTeWwzWkhCeUhMaHR5OWxsamp0Q3JvZW5RaDNkLUtZd3dVcVpUc0dOWmo4WUkwdk13bUJiY2ZYUGVMa1NWZU1rY2w0eDhid2tJQTA0YXdmYXNVMm5VX0dEb2o1Rk52cQ?oc=5",
+        "pubDate": "Wed, 16 Dec 2026 17:00:02 GMT",
+        "source": "The Motley Fool"
       },
       {
         "title": "Fed's Bowman closely watching inflation for clues on next interest rate move - Reuters",
         "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOc3BLRV9PT2NXMXNkQW5hNEJiYmVjQzQ0bHhLU20yNHVfaFBXSzAwOTQ0bXZmM3RqSi1VNGN1RU5EeUhrOGs4STMzRUNMTnVzN1FZcXJuTnNhOWZueEZBeDJrV2ctMGo1UGhiM2x3R1dLdnRZTHphd0l3SDVBLTRGYlFGTGpVYVRxdmJDMWszR04zMEljWUdUTE9DV09kMlFfaUJnZzB2cVFmZjZXNjRRTA?oc=5",
         "pubDate": "Wed, 16 Dec 2026 16:06:43 GMT",
-        "source": "Reuters"
-      },
-      {
-        "title": "Fed's Williams says demand-driven inflation calls for tighter monetary policy - CNBC - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMUVwSFRCbFF1T3dtZlliZG5IbFVQODl5YkIyOHQzV3pmbVFDb0IyUVBzTVlCeVRPZks4VXh1QmpLeV9TOW5MV1ZXZ2ZPOGhPbnVOaXZWQ09SWTZQaVpjQk12b0pCd3h4NzU3bmNnaGVSTllNQ3dqQmxXRGVtWVNzbEc4dEN0TEZHd1VaMXhLWHpYLTBiZzRJejdac1pYd2EtaDlXNmpKb19aTWd3Q2l5d3lTd0I2bl9USmprSXVQMzR1cFNHcnNPTi1R?oc=5",
-        "pubDate": "Fri, 18 Dec 2026 16:22:40 GMT",
         "source": "Reuters"
       },
       {
@@ -41997,24 +41985,48 @@
         "source": "CNBC"
       },
       {
-        "title": "Trump is 'disappointed' in Fed Chairman Warsh 'so far' - Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOd1FrQ3RvYi01LXFyTlloRHRfTXNvUHI1cHU1YmdhYTRwS2k1YnFhMkVsaGpUSTVZd2ZfVzRfdW1EaVpjQU9XZ1ZUT0R0MGI2ajVBRXRpUjB3aUU0N0Jtc1Y2ck9fYTVNbnl0WWlMY2hSeWowZWRVcWZMWjdlRjMzQ2c5R0RzY2ExcS1MR2lXeFN4QkhBV3E3blJkc2x1Y0REUU5OSGF0Q3R5dUF6TEhaazFxbnQ?oc=5",
-        "pubDate": "Fri, 18 Dec 2026 09:24:27 GMT",
-        "source": "Yahoo Finance"
+        "title": "Libya faces import-financing squeeze after US suspends central bank transfers - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQjg5Z3dGWW5rVFhRRFB2SUtWU2dSb2tiNllWNms0bTZHbGVlYjQzXy1YWm5UUE0tT3A5UDJiNkEtMDlOclJZYUtxQUtWdzNpWHZaRWpWRmM1TUVFbm1hSjNSOVB5YmQ5ak0zVElBQXFzcGpKYlBfMWdXc0o4bzVFVldVWW1BRjNyRFpwdHRIYlEzTW9ZY2VSSjd0elV5b200STU1bzN6UURGaDJJTEdVaDdMMWdrc3pIbnJFcWhndEtuTGpQ?oc=5",
+        "pubDate": "Fri, 18 Dec 2026 15:06:36 GMT",
+        "source": "Reuters"
+      },
+      {
+        "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027 - BBC",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ILVprakZaeHRrLUd5UkljRWNJUjBIdl9HV1YzcUdoVVlTVVNhLXBRTmZVa0VXbFBDUVlIX0o2Wmp5eURNUjRUeXVVcUxJbm9JaGNmdlZpSEhIQVE?oc=5",
+        "pubDate": "Wed, 09 Dec 2026 08:00:00 GMT",
+        "source": "BBC"
+      },
+      {
+        "title": "The Federal Reserve Keeps Hiking Interest Rates: Will It Crash the Stock Market? - Nasdaq",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORE1VMzJneGt4dnhVVXdIbzVoZTJTU3hTNzVwLW5jRkFOWXJZRm9pTVJkekxOSVQzcTFvUkNWN0dhODduMmUzVENZRHdOODRtTDBwcVpzd1A3N0o0ZG1Zc2w0ZFNJbU1BeV94NnFuSGUxNHFyUlcycXZxM3oxVFRkT3pPRVUxaDNnNlBjS1E3ZXNnRmRmeGhRQzRHRkJUYS1hTE5qZw?oc=5",
+        "pubDate": "Wed, 16 Dec 2026 01:20:00 GMT",
+        "source": "Nasdaq"
       }
     ],
     "India": [
       {
-        "title": "Market News: Share Market Today, NIFTY, BSE/NSE LIVE, Sensex Today, Latest Share Market News Live Updates - Livemint",
-        "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFA2eURra0RNN0hZR0ZxYmMxV00ycGZkVS14M1JaTGFnc2lGeVdLS3NUaDQ0Q0pKSkpLbDcwMUhQN1lwcHJNbmc?oc=5",
-        "pubDate": "Wed, 16 Dec 2026 08:00:00 GMT",
-        "source": "Livemint"
+        "title": "RBI warns public against fake Rs 10 plastic currency note circulating on social media - bfsi.economictimes.indiatimes.com",
+        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPOFZMd3dnbEdLcHd2ZFdCMEpzaVpucFpZeGhma0VvRFVoMTNfYkZxbEZWSVNsYW1tbldHNTh3TUlnU2thcDFCZ3BqeGc1S3RCWW5ab3J1dUFpNWZfdzFUbmxobzNHT3dCeXc0a2dDUF8xemFvd1BTTXF1a3ZsTUM3eE1zbl9GdFZUR2lMZFN1c056cEcwQ0lyVDFQd1YxTl9kbmtqWllGVkRwRFR5T3ZuVktUYVA1YWZTT1M0RnM1REQ3dmkzVnN6TVJhVkZvd040OFcxVUpGaWVaVTlFUlRz0gHkAUFVX3lxTFBQZW0yTENEZ25BeWhhX1hOVEFTWWRScGZKaEdaeEZVRm5yM25ieWV0RFBoNFFuOXhDUzRFZDcySXNjS1hfSlpWWGFTYUh0OW1GQ21XQThXS3M1RkpxbnlldXZHZFNkLUFlbWVndk4yTGVkR2FyV2ZJUmdUTmFzQmZrRWUzbGpRSzdRZDFPMllmeDBNdmhZZ2ZPZmtzcmRENks1U010SElTbmV3eXBKUmkxa041MDU2emdzZVRKeTJKVjcxTWMzZVlhaURLS0VQaTAzMFktbkFpN3o0V0JPcVJXcEV2aw?oc=5",
+        "pubDate": "Sat, 19 Dec 2026 10:33:21 GMT",
+        "source": "bfsi.economictimes.indiatimes.com"
       },
       {
-        "title": "Kotak Mahindra Bank gets RBI approval to acquire up to 9.99 pc stake in IndusInd Bank - bfsi.economictimes.indiatimes.com",
-        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNSS01aGJfb29fRUxTeHRtV1h1b09JYXJTbkhYX0U1ZDViZ3RJaFZMLXRlRllhYURLM0wyTElKTWVDOWk1b2MtNENxQmw2YjBjN0hGRk5wUGxteHlZOGo5a3VKS0xNaXVvRWN1S2RfM0lSRnFOYXVYUmprMlBGRmMzTGEwX2RlaUFLOWxSU0pEcUNwQlIzcmxDMFFoMEQwNjViWVlSWWNGVGtFTTl1ZjVvd2ItU1oxVXhnRWNxNTRMcGp4SnAzNF9jWkIwanZLaFd3MWIzNXhXN09OeU13Rnhv0gHkAUFVX3lxTE5UQVdxb1d3ODZXcVhQUkQ0YUE0OE9SWXRfSnB2LTF1bm1oM0QxRlQ5djVfeTFXMU95NDdqcEp2SHJmcTRGWkNiZ0xES3VWdmd3akZtZ3kycE9zQklUYjFSb3N0b25rbjVYUkg4VVRWMTBEMXBqZUZiYWJwRXpWN0c3azAzUnhMajFCSkxHdDZBMVdWNFl6REJrWXhpMzhBTWJrNGVQX1RZVlZVWF9oOXozdzdTcTdHWUtWOWNaRndxaHl4U19tNlVOd2tUYUMxdEFBbEZ2RzV0SlpEMGJZYUFFdVc1eg?oc=5",
-        "pubDate": "Sat, 19 Dec 2026 03:21:11 GMT",
-        "source": "bfsi.economictimes.indiatimes.com"
+        "title": "RBI allows Kotak Mahindra Bank to acquire up to 9.99 pc stake in IndusInd Bank - DD News",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcmNvYmVhZDFock1jdWJIY0dOclpJeUtUbzh2b0ppQ1BKdnNzbXBXN0pEbi1HVWRONDdyTDdYVWlDYm1TSklfa3U1aXJiRUpMNEJjdjJfYWRKT2VGYVhSU1FSNG9vUUVHaHlVUEE5ckZGbjZ2enJKbWpsN0wtbF9FeWI0Q0tENU1RZkhfd3p4b1liNFBoTDRJdEpVNzZGQ3NCOUp3TVFBQQ?oc=5",
+        "pubDate": "Sat, 19 Dec 2026 08:11:27 GMT",
+        "source": "DD News"
+      },
+      {
+        "title": "RBI Governor calls for \u2018firm and forceful\u2019 response to inflation; MPC minutes reveal 5-1 Vote for 50-bps Hike - The Hindu",
+        "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQSWh2c2E1U3N5ZXpfc3VIUVhyNkxZRC0za1RXSGw3YnBIZWpwbTllTndac3NWN0FiQ1g4X2lUc2RhVG56RGZHR0owaksxLVZlaF9GYkw1ejl6YUtlVXN4ak5PSUlyd3pmN0RGZUNmYWJzblFxZllSX3AzcUU5SDc4SUhWUW5jV29JLV9UbnJwODYzY0tFRUhjZ19sNUp2c1BnZ211WXZtU0tmenNVbXF4WTlkdVAtNkpwZXFKM29VeUlEb2lUUlVwTGVTeVRTSW9adFRiY2Jtdmk3UjBCLUdrcWdsVG1yYU9HSndZUzQ3eXdfZjdlaEpxOGJtVW3SAYMCQVVfeXFMUHFBcUE5ZWdUbFpzY2pCRjVfQjhPUm1iaGRTVWU2MG5TWFFOYXhFVFdSa0djTGxyTkx1TmUyNE0wN1Jwb3dnXzBOSTZHWW5MMmJ1N0llSkN4LUx6TjdWYXlEZ243UnBxeHhUNk1TRzZFcFQ3X2pfY0FFdDQzbFBoQ3B4UGJmUkpaOW9jVTNTb3d0Vy1id1VGZ2tmWHktcXFzbnBYV05UZ3doX1QxYk1nd0swVWZETVp6ZkJQQ1QwLW9nd1RvMkJNSi1ZZmVrT1h3dHp4Tjg1QTItTGttdEJCYkwyUVJiY2hwQWVtR25PdEU2R2FuQ25TYVNGdjRFZ181M19fNA?oc=5",
+        "pubDate": "Sat, 19 Dec 2026 09:50:03 GMT",
+        "source": "The Hindu"
+      },
+      {
+        "title": "Latest FD rates after RBI rate hike: Earn up to 8.25% interest | Public, private banks, SFB fixed deposit rates compared - Livemint",
+        "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNRlVEUXRpSElOejFzOW43WTZoX09LME1tZ3pISVhZam9qS1kyM0syWktlSUJKWTNEbW43QUN4NmVZWVQwT0ttNGFNOW1LeUR3QUR6c09qcTZZOGlpZmhxOXpWVGxtRzRfWnBnM3FQaWowdFVOY0ZEX2dXcEtjSnBUemtYWTZibV9sSkgtQW55Ry1ZaTltYVlfOGJ5SnltQ2RtR3FEcDV0MjZBVldJZkJ4U05GdjFBZC04WXZpUV9fcUgzT3l4Z3lfM3RtUDc4QkE4MHplYzhGSm5XeWhsUEEwM1Z1OEFubDBxTkFLNlROLWE1YU90TTBmeFpVTTIxT1h1YmhoTmJNb0VyX2tYd2w40gGUAkFVX3lxTE5HNk9QWkRnakNOV200RVl4b0pzaW9ueWxGMDQtdHFkbFRDN3NyUkdsSDBsZTZtejE3aVR3ZXRGWVdmeDRnQ05QeUQwVS1GQ0g3QVNmZFk1STd5dHhZdE80U2d1S3pKdE1xV2MzcVRYeG5VczhNdjREcGFrSW5sdzBLTUo3WmZvUlg0Z1NEQzJ2MWpaQ1dXZEhqcGRQT2VLZG1uOEJISFVpcVpMaGZBSFBQT1B2QmlTUDF6SWxJMFlZSTMycEdZUWVieHNBREFhWE42WFRQUUl5TEs3UWRWemc3Q3BPSzh4SmotVnZaR19tQXd3OHVJckQxZVZVVG82dkJCcnhVYWJyb2xUTnAxZU1XbmEyag?oc=5",
+        "pubDate": "Sat, 19 Dec 2026 10:01:49 GMT",
+        "source": "Livemint"
       },
       {
         "title": "RBI minutes signal no immediate rate cuts amid elevated inflation - News On AIR",
@@ -42029,51 +42041,75 @@
         "source": "LinkedIn"
       },
       {
-        "title": "Introduction to Private Markets - BlackRock",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbkRXcVZBV3lUcUw2Z3ZvN04ycjExVmUyUFlUd1BaY09zOVhPd1hCb1NwM29VazdOZjBCNWpGOWxVQVUtdS1IeEJqTGlOcXNiaUx2RC1xWFp1b3NnU0ZXYUd2QWVpUl9WcjJtdmhSVzdIanhlM0dYajlvUWg4b3g3SEtIc293VkloNnV4RXFMS1VIMDBpeUhGWjRfWXFSQzBtZlFaR3F5M1BseTU4b2Zj?oc=5",
-        "pubDate": "Sat, 19 Dec 2026 05:19:11 GMT",
-        "source": "BlackRock"
-      },
-      {
-        "title": "Sensex, Nifty Witness Sharp Closing Auction Volatility as Sensex Swings 780 Points on 18 December - Kotak Neo",
-        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOcmNrejM1ZER6S19nMV9TMlJnZ2drYXVxV2NBeHRsQl82SncwV3c1N1FMektUUGFfZTRGSkhDVG1hN0RLUjJmUHNCUVlBZktMeTFYSlJtc09tWUxYZ1ZkdExZb2h1UVNTQ1Jub1dpVHdoTEpOZFBQNXJJWERlaFRFeVhybHotczFZZnY2LU1uM3ctSzRhM2Rla3c3eDVVZGJYb040Wklnd0MtWjRXWUxMOGllS2hUNDVNcjVyNmt0T0lIeWlLdFVzXzJ1QTg0LVpUSFZEQlpB?oc=5",
-        "pubDate": "Fri, 18 Dec 2026 12:33:09 GMT",
-        "source": "Kotak Neo"
-      },
-      {
-        "title": "Is Santa rally a myth or reality? What Sensex data over past 10 years indicate - The Economic Times",
-        "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQZzZXdXluVEZON1F3U2N0ZGh0bVBNdUNZZ1dEQ1ZhTWtzVjl6bXFVck1rWFBhbEE5SGFPd3EzLXpNaXB0cEg5dk1GZ01MVmU2a3Nuc3N0QkxNTkdvYWEyQ1JqeVdpelIzbGZVcnNEdmFod3ptMHI2NDZMUmxZX0YyVG4tLVUyRGlsSU9YMlVBbTU0WXRSWW5YSEljX0dUOF9kTEd5VjdvVklBQTdzTzhzazFsWU9TQTdKNUQ1bnNOYVhsd2x4VXV1MmZzYXZEQUN3MEZNVWI5TGt3T25MZVlIOWM0a2xsZ9IB6wFBVV95cUxQdkY2TTF0Skk1R25FTHhKRUdSalJFNUNLVlpHNUhuUXo1bGpGWVVWQVFXaUxaZDdGTXhMdGczMm9YS0Nob2YtSE1KeG9vS1FubVNnc2M5WDl3Q09HRk93WDZrN0t5T01ubUdLMC1COHJ4N2hQZV93Qi1UVGNWd2tMMHZaNExtQ00xZjkxOGlINUtybWstSld1czFNcFBmU2JlX2FRSzAxZlVGb1kzZEdyQ2ZJQXFPck92ZUNMX0hZZXo3cFV1Tjd1QWx3d2Jyel8zR3o3bjBrb1pwWVV2UEtMM2NZY1o0ZTNDY0tB?oc=5",
-        "pubDate": "Sat, 19 Dec 2026 05:06:21 GMT",
-        "source": "The Economic Times"
-      },
-      {
-        "title": "RBI approves Kotak Mahindra Bank's proposal for a 9.99% stake in IndusInd Bank - Fortune India",
-        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNY1QtVDFPSVdNNUNudzMyOWs3eU1NMlAwY3psVk1jTmdGamRRT29tbUFZWDNIUURWM0xzVDc3eW1INU85WGpjV0w5VEhXNzBxejR6NUNpVjhvdUF2WGhyQUFfaGRlWTVZeFFKX1pLSFFNVFRkYnkzLXJ0NVNYRk1WX0dIeUhKdXlMeW5jQS1SQmZIdTRPSzhCbWtBa3FjaEZuNjd4NWw5QWlkbUxMZVFoanRiS3JkeldReEpzek9ud0JqQ03SAdABQVVfeXFMTWdEeDRRRXg3YnJlc1V0SlI1eXhjLWFQOS1EZTJrTlB6YWpOMUI5bXhMOXZIWkdGcEd4c0k4SXdOeGxLLWNPbFAtM3pxU2ZxLVN6UllVNkNQRlVfRUlmWmtPdVhTMlpuTDBJaHdhdkQyc1JXeG9CLXNvRU9mZWxuMTZLYUl0b3MtbUduS3JROENuYXR1dHZzcnpZbVdpUU9iVFg3RWhVRHByazFDZ1VtbjRwMjY2LUp6ZHpfWEdxV2NfR3BoaC1wd1VhWDJBRVVuNA?oc=5",
-        "pubDate": "Sat, 19 Dec 2026 04:41:26 GMT",
-        "source": "Fortune India"
-      },
-      {
-        "title": "Sensex, Nifty end volatile session with marginal gains - DD News",
-        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQR1pFSGxoMURTZ1YyU0xtWUNrOHN6dTBpTUdSLXVFX3RDaWVvdUxPTklsS3BoempQV1ktVThoZkJoZTI4MUlXUkFheGJxdUF0YVFuMHhPVm5sXzk5TVctWE43RzZuX2huelVSVHMtVlRxc0UzQ0lSU1l4TEM0QWtLa3pEN2Z1dw?oc=5",
-        "pubDate": "Fri, 18 Dec 2026 11:09:30 GMT",
-        "source": "DD News"
-      },
-      {
         "title": "A stronger circular economy for a more resource-independent Europe - European Commission",
         "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPV2thYVR4UEY5NUNucldRWDk4VjhJTV9OTC1LRGtLUUhYVkEwX0syR2NJSVE4OF9rbGI2ajVtOWNtVFR4RmlDVFhNbWlCa05kWHEzdnNEeDd0YVhQS3BNNUpaZEpmNTFDcGdqd3dTVkxXbGtETTNWTzhVS3A3aHA2Z2VkMUR0TTZfdDJROEJjaFhhQzVFMUlGTjlGeU9RWENkM25mdGpoUldrSmlQZ2R1YmFxY2gtUV8zVWEzdFVB?oc=5",
         "pubDate": "Tue, 15 Dec 2026 15:41:06 GMT",
         "source": "European Commission"
       },
       {
-        "title": "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry - CNBC",
-        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYVRDSHdjYk42Q3hlR0EtZ2RPa1J3U2J2cnlCbmJ4OGE5b1hXdFphWkVuS1UzeEgzM0luaTB4SWdpM3pRN211bmRrUURZV3JlWjhiYWxCVEpLYnhfbmd3WnJqNkM2NHNycXJxNVpJR3R2WWhfaUtYQkVfcDk0SWoyWEQyTXZVNWljS1E5X0wtem0yS3YxYzhSN2pvUXRGWnlUcEl3aDBYaGVubmRhX3kyXzcybFlrS0UydWJ4dFJ6cG45aUdS0gHKAUFVX3lxTE1ZSmxPT1JBQ0lfZk5wajlJMlg3eDBHb1pHem1oQk9kTGMyT1dpMXJlbkgyU1hxUDdXU2hSdVdtY2hWaGxETU5IQ29TczR6V1lxSS1vVXRDR21vYUhlSUxBdnluczlydUVNVzYtVkJ2NmVBbGlwNHVsQm1qVmttdVhlNmc2RWVEa1hKRmNuSHluSFZXSDFpYXUwUjNJbjlEQ3F5b1ZCcEdFc3NKd21pV3o4X3Q0c2UzdlQ3cndPamlIVklialo0R0FndFE?oc=5",
-        "pubDate": "Fri, 18 Dec 2026 14:55:40 GMT",
-        "source": "CNBC"
+        "title": "Falling energy prices, reversal in global rate hikes could limit further RBI rate hikes: ICICI Bank - ANI News",
+        "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOSW80bjlid0hFWjk5QkZWcXpWZTd4S3hYUHJuQ1d1LVY1aTUxdEFISzV6YkNTRlBlZktmUjNneXhPM24yY1NKeEd2aWlQdWx4cGExaTRJYi1tWFhkcTFndWtCZFFCOVhxNkQtbXdlY3BmTGRnSm5OSkdUa0VLbTBwNTgwUHNNeFhud0stRnpvM25OanE4MDBlWTYwRDR4UXYycGNTLWNMS1piSFpZeEVaTWlnVWNJX3RVZjl1T2pTdi1FUW42S0lRdmMzVHA0aG15b2dGWXU0THZsSExrSkJKNGx0aw?oc=5",
+        "pubDate": "Sat, 19 Dec 2026 10:02:00 GMT",
+        "source": "ANI News"
       },
       {
-        "title": "RBI penalties raise questions over banks' handling of unauthorised digital transactions - bfsi.economictimes.indiatimes.com",
-        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNbkRBLVlzSHB2OUh5QVQxd3EyTzFIVHR4b3FiWUFaWmRnc2o1RGZNZnB6R3VTT3JYT0pNN1ZnaVRjcnVoWmd6TDlSVHc5Mmd2VHpQWV9oem91aEhQUGRSVDJNX0NWWEFZSlE1dFIzZ1BOTkswUk43RUlRWjNTbXBETnhxanB6VWpyNzJqcEdvZjJMRWhOZnA4YUxmb2xYa0VNOWRCTWU1QWxKc29sRWhGaF9VSUFRZGIxSF9vQV9ZbWtRM2R2OXhiTW94MGxKQlR6ZWtDQkM0b0ZRUHFzcEtUMdIB5gFBVV95cUxOb0xLSUxRa0tDSU1qUTljRXZBQTRoUWZuVXB3ZU9RM3VqOFRLNWowa1Z4b29wdUl4c3luS3hDeXlOTlZpSXlfQTZ1ejZTd1N0Wk9TT293SmpMWlVGTjE4VzJ1bDBrV19xUERKTWg5ZzFGanhYcFJEYWtNeDZXV3ZKWnRqd2xhenhpdUV2bkc3TVV5bnV4Wnp6d1pzSzBpNUF3RHdMaUprcDdzX2JmOEN1aGV6R2pyWjU0dVZfa1N2N3hRVmNaM0ZpazZ1YVZjeWV5YlFsMV96a3JXR0ZSdlZyWE1HeGFJUQ?oc=5",
-        "pubDate": "Sat, 19 Dec 2026 02:26:10 GMT",
+        "title": "Nifty stuck in 25,000-26,100 range; consolidation may likely continue - The Economic Times",
+        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNYkctTVRCLXhrZ0Vvb0IzSGNUUXVyWkRFMldDVFVnWDdjUER2RVA2U19DdnNjNE5IemxYN01DLXhTUjBmbURuZXVKTUh1aDBWSk42QzdPQ3JaaW42WnF0RkNYOVY0ZjFBY0JMb3pHekZlN1l6Q2hJOVJuWkkxYWllTmRNSDhDdUZsQjZfVk1lejh1eUkwT2JNOU04YXlSYnhIOFJNWkJSa3h0VUQ1VnNGejJOUktGdDR4Tkp0NXRWdmhrcXhJSnhXTDNscFRTM2FQVGdXYzRvNNIB3AFBVV95cUxQUmVoTUtNazExVVhDajJRNkVPWE5TS1NMNnV5aE1SR0ZhWDJCVEtUTndYOHFVdkJXZ0Nyc25JTV94aGhKOUI1c1B1ekJWMS00akt5NzJLM3pfeHhDOFVpWl92VUlCVHhpZzNiM1dfRXRiWXlfX19sY1Q0VGFzWWJzOGVkZ0tWQXVnbzloelAxX0NaVF9hamFZQkZqYTc2LXR3WDc1QmRzYmViQ2FtVl95U0YzdkJ6TUxYd0hkTVRLcGtCOGdQX0ZhdGc3TlhkeVdXQWd4TWlES05CQ1Vk?oc=5",
+        "pubDate": "Sat, 19 Dec 2026 09:47:47 GMT",
+        "source": "The Economic Times"
+      },
+      {
+        "title": "Press Releases - Reserve Bank of India",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5vcXhGd0VrMFhoNS1yN3RUQWl3TFhLV2t4MU5KXzVVNmNlUURsQVIxb0M2RTJDaThSeDh2bTYwYXNQQWhfd3BydzFyNGxnU25fMUJxYnoyOFBxcmNPcFRZcW5wQ1MyeXZSQWNhWGltYw?oc=5",
+        "pubDate": "Fri, 04 Dec 2026 08:00:00 GMT",
+        "source": "Reserve Bank of India"
+      },
+      {
+        "title": "Introduction to Private Markets - BlackRock",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbkRXcVZBV3lUcUw2Z3ZvN04ycjExVmUyUFlUd1BaY09zOVhPd1hCb1NwM29VazdOZjBCNWpGOWxVQVUtdS1IeEJqTGlOcXNiaUx2RC1xWFp1b3NnU0ZXYUd2QWVpUl9WcjJtdmhSVzdIanhlM0dYajlvUWg4b3g3SEtIc293VkloNnV4RXFMS1VIMDBpeUhGWjRfWXFSQzBtZlFaR3F5M1BseTU4b2Zj?oc=5",
+        "pubDate": "Sat, 19 Dec 2026 05:19:11 GMT",
+        "source": "BlackRock"
+      },
+      {
+        "title": "RBI penalises nearly Rs 6.62 crore on 14 banks in 2026; KYC, customer service lapses among violations - bfsi.economictimes.indiatimes.com",
+        "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxORzAyQXh1UFJUTEpTUFRYY2xWekI3em9RUGo1X3VjM0gyeERnVnF3Q0xJemZkOFdocGJfU095a1AzOFhFbm56WFJ3R181Y25hTUQxTjMwYzhKS1pINEl1MUlIVmJ3d2h5UUtkc2VYMWYwTzlkNzc1RVp3bEdlMHZlOERLVEFzdDV2VHRtcXk5dFAxbURWOXhrRjI5WExQblBLTzBBTmpCOVZ4ZkRzLTE0LXY1OW44bkxkTWtoVTkxWFg2aVQ5SFRHdzNLMzBWdk5fT3FTSWh6NVN3aXNDVW0wdV82dXNSRzBY0gHuAUFVX3lxTE1pUV9QQzlKbmJkemtqSGNrX3NQbVFKeG1DWHNqQlhQelphV3JLWmdPZHNneF9ocVNfUXluRFJpU2VTMlBUYll6V2JwckVLd243RzA4enBYcjNhQmF2cmgwbk5PclN5bDgycUN1em1PdnVZMk53NFEyNkhLVWhsaHJZUkhkMWZFUTBpa2NjU3dHaWFHR29vcFZzbkc2UDZvYno4R1JkdkUwcm5ZWmdRMC1mOUx5djJzdklVdkFGVXVrUHM2OUNfcWJFNl9UQ0VNX0tjTkpKdWVybU1ETnpYM2YyTk81VUoxUHZKSk83R3c?oc=5",
+        "pubDate": "Thu, 17 Dec 2026 13:12:39 GMT",
+        "source": "bfsi.economictimes.indiatimes.com"
+      },
+      {
+        "title": "Can Nifty 50 climb to new peak amid Santa Claus rally 2026 buzz in Indian stock market? Top 3 factor, 10 stocks to watch - Livemint",
+        "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOMGxRWVMzWVlLcTVtREU3bkJTcXQzQWZqTS1pTVc5dDBkR0FUUTBRVkxUa3pENlRkQld1WU1wNVpLVEFBdllmUWdDbGo5R0tZS0x0R3dIeEdBTWpQdi1zLVc1VmFReTc3dE03VW8zYldUem45OW1JMkIyRHFDenZTMVFZRDI1X0hwSmEyOU1OLXJQTno4bGxNT0sxYjNJc01hVWx2MUwwaWpWaUVNQm9MQmVuT2hLVFBnZGNabVZkcXRiVWxNR0E5SG81MUMzY3RtTlp4WWs0d0o5THJxWEdDWi1qLXQ0cENpbkZEaU8tLXljZllEeWtqZWtCbVNnXzlIc2pYY0tPd2o2cnRvd3g0YzZrNjQtVnfSAZwCQVVfeXFMT2ZiUmxWX2wxbl9pUmxWa2dvTXlPYkI2SUZlWVY0OWUzVHBJRkxRQkdBd0FVd0hnSFFyc3lvWkIwRVo5eHhPRi1ZV0NmbTNPb1d4SWR0UHpPV2tjRWtkZDhFOUhBUy1TbTlXQlBEZjNvbURfOWVYeVBMN0g2bHI0V211UW9MdVBIbklLUGc2ZjJwMUFpYmFvYmV1Mm1fWkNMMjg1dkFpM3k3eEZIdUI4eHdqVXpjWkRRVVJKY04zb2s4aWh3M2c1MFY3TGxNRjFzRDF6ZUFzNENvc2VoYU15YTM0Umhpak1ad0dtVVNuc1UydjFqMDhpc0RPdUo5QVB1ZndoVDR5Zy1taWYzSWtwVmNSUWNSZ3dkNzk4QVE?oc=5",
+        "pubDate": "Sat, 19 Dec 2026 11:23:14 GMT",
+        "source": "Livemint"
+      },
+      {
+        "title": "Falling energy prices, reversal in global rate hikes could limit further RBI rate hikes: ICICI Bank - The Economic Times",
+        "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNTFZCdTJpX05fTW9ZWmpiTFBnOTlpQWRuczZDLUgzcUk5Y0xDSXM2NnhBb0hVRE9LMmFFRUhMTmpma01oQVZkai1nRVIxMXN1QmZUQVpVZXJfVDkyU0xYNzdPVzRrdTVqUDdQOXZ5aHBwSzZFVlc0M1R4Y3VKVEl0QVRrRW1Sd2ZBRTZXb3ZDTERReEdjQUJBY3dhMDV2dTNKRHdGcVF2Rmxma2hQVXpaaHhvc2JMZ0R0a1ZFSThsOURQc3FBYXdCNUM1am1BNVRXYmp6VXNYcDI0RnJOODl6N08yQm9oNFdnbHluZUhYbHFJNVB1SGNleC0zWTJ2UmczZzdWY1F30gGLAkFVX3lxTFBzYkdWQVVpc2cyd2hLRTdxbmRtMDFwenZtQ2liTkpOQ2RtYkxQRG4yZEV0V3k4amtwTzlaVTJqLU1kX3l6dUNvR0FYeVJUdlM4eG5pZ0lLYnJYZDF2T2RENXV4dUdxMW5LNFJiWkFydXMzSEpOSjh5cXZDZ3hkcndtcGwxV0tJbDYtRW5RR25QVzROY3NqVzUwNzFUM0R0eHV2UWtVRnpGX2ZCeWlGYlFoNTFHeUxvcjhCWG53UEFiblJjRVhvYTBUV0JPSlJTZVY1ZFRKR0pQcUI4WWs5d2h4TW5WdHFRNzdwN19fY3AxbWtfX3BQbDFYbTAtSWMtOGxxRC1XdEVVQmxwcw?oc=5",
+        "pubDate": "Sat, 19 Dec 2026 10:33:34 GMT",
+        "source": "The Economic Times"
+      },
+      {
+        "title": "RBI likely to hold rates steady until Union Budget, shift stance to neutral: SBI Research - ANI News",
+        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNWHlqQ3dFYUhoUkNQa0cxaTBLbUpNWXVEV2pwZVFWZ2hMNUZkLVpRVFA1VGlUMHdDWlQ0QVR2UlZrcHVwOEk2UWFieWM2dm41MTl4UkRYbWdQMFlXQ1VyXzRUUkhfeEU4c1RKNzA4ZjctUU5QQjd5Z29UUi03VjI1dmZYUjdKNG1udm5wT1REcHNqekppNU9XQnFFQnp2UHBId09KMFdURVV4dGFKSTdPYmlydkpvQTJpaUpYMFQtWjROWHg3elNPQkJRTkpPTWdyMC02enpn?oc=5",
+        "pubDate": "Sat, 19 Dec 2026 07:17:00 GMT",
+        "source": "ANI News"
+      },
+      {
+        "title": "RBI conducting due diligence on IDBI Bank's potential buyer Fairfax - ETLegalWorld",
+        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSEN3X2d4blFSN2xEZ19JcUFDek1WTTZfUkxqOUwtNjR4SEs2LVZHaFZKQnotMlJPREt5ejlPOEZqbGFwc0ZybExyOEVpT0oyRVFuZ3k2Uy1idVJmWk9XczFacXVLc3lEMUdrcTFJclpBQkROUjJMV0JxMngxbGxjYnNQai1rUFdRU1lCWDhNemxvMkpEaWJ1VlVlbFQ3dUwyWkhaMTk0ZnR3LUNnVDI5ejBfaEo3ZkZMNGYxVVNwZHFuUUJpbUl5R3ZtcnlOOU5J0gHWAUFVX3lxTE5ZVFNRSGJMNXE0RDdMS05XelppV1JDczhLZ0xyb3lHd0lhaThCWEV0VFdRMWVYQWhCdTgxMC1WTWdlTDg2VC1OUmVCb2pnUFd1cXUzbzYtUFdvZjNBZjNZbWhXd2Rna2Rqa2lrbzlsR05ZRW9kY1h4MnU5TjUyM2VtWWxjLTRGNDFyM1E0Q01CaVM3TGx5VXp1REROUDNKZ2REa3JsOWowTXZtWWRfSFAwaW50Ti0wY0lKOE52RnhBZ3c2MXUtWm5VaTI0dGRVVjVpMjlhNVE?oc=5",
+        "pubDate": "Sat, 19 Dec 2026 05:50:07 GMT",
+        "source": "ETLegalWorld"
+      },
+      {
+        "title": "Indian equities, gold, real estate, debt, US markets: Which asset class delivered most consistent returns over 1\u201320 yrs? - Livemint",
+        "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQbFpkaWMzYV9XcXhVeEZuUDlQWFJHeEVzeWZyZVgtVzFUbngtc3dUTUZsSlF4am8xQUJoTVNGRmFpWVFWRVZZWGxNSmJvSHFHekRKSm9KUTdMa3dDcjNoR0lja0R4UWVwMnc2MFVUdUFadjNlTGNwT2c5ZDJpd05CTHQ0LXdPc0sxTjdPLWJUM0pPQ0VWSHRsZEkwRUtlVHNDRkdGbzFRQXB6UUtfMVU4Zm5Kell3aFpMUE5hQ3ZhZHRRNlhxVnh6d2w1NGp3QjZRazAtR2VKZ25FNXhxdVNwSVJZOTgtck9XeGRHaW5VMkFGazBLdDYtbDZOY3lXYmE5RjRXbmJDQ3BIN0lOTXBR0gGUAkFVX3lxTE4ySzNNdUJYemNpOGxoeE1kd3dUdnlwcTgxcjJBdG9hUlE1YURtTjNqY0lqLWtfV1dzNHZrN2t2cFlZZTc1dFAyVGQ4d2d6a0llTkRwNlZReGdMNTNvazRnSUNZWHgtakhrc3d5VmQwRW1zNVpxVjg1V3pXZy1wZG92ZUtiNy12WVpwdDFlbFRjTEZaVFVrc1AyS2pDaWZETlZYaXdSYmJwS1hiOEhoa2JRcGFiM3drMl90a1ZXTV9PMlVabVdvX1VYb3ZMZ3BaMGRRV21hRWE1Mi1PbTRodzUtbmxYeFZ5LWhvdmREeWlONXRBMTZHYU1QS0hTMTlhUV82UElwYS1nY05UeEFEVXhSZk5ZMA?oc=5",
+        "pubDate": "Sat, 19 Dec 2026 08:55:33 GMT",
+        "source": "Livemint"
+      },
+      {
+        "title": "Kotak Mahindra Bank gets RBI approval to acquire up to 9.99 pc stake in IndusInd Bank - bfsi.economictimes.indiatimes.com",
+        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNSS01aGJfb29fRUxTeHRtV1h1b09JYXJTbkhYX0U1ZDViZ3RJaFZMLXRlRllhYURLM0wyTElKTWVDOWk1b2MtNENxQmw2YjBjN0hGRk5wUGxteHlZOGo5a3VKS0xNaXVvRWN1S2RfM0lSRnFOYXVYUmprMlBGRmMzTGEwX2RlaUFLOWxSU0pEcUNwQlIzcmxDMFFoMEQwNjViWVlSWWNGVGtFTTl1ZjVvd2ItU1oxVXhnRWNxNTRMcGp4SnAzNF9jWkIwanZLaFd3MWIzNXhXN09OeU13Rnhv0gHkAUFVX3lxTE5UQVdxb1d3ODZXcVhQUkQ0YUE0OE9SWXRfSnB2LTF1bm1oM0QxRlQ5djVfeTFXMU95NDdqcEp2SHJmcTRGWkNiZ0xES3VWdmd3akZtZ3kycE9zQklUYjFSb3N0b25rbjVYUkg4VVRWMTBEMXBqZUZiYWJwRXpWN0c3azAzUnhMajFCSkxHdDZBMVdWNFl6REJrWXhpMzhBTWJrNGVQX1RZVlZVWF9oOXozdzdTcTdHWUtWOWNaRndxaHl4U19tNlVOd2tUYUMxdEFBbEZ2RzV0SlpEMGJZYUFFdVc1eg?oc=5",
+        "pubDate": "Sat, 19 Dec 2026 03:21:11 GMT",
         "source": "bfsi.economictimes.indiatimes.com"
       },
       {
@@ -42083,46 +42119,10 @@
         "source": "Livemint"
       },
       {
-        "title": "Closing Bell, 18 December 2026: BSE Sensex and Nifty 50 End in the Positive Territory After a Volatile Session - Kotak Neo",
-        "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPVlBaNGw5eFc0dS1zdm1XZVlRbDg4am9oN0RGZm1BeHVwaGtvbHRyQV9mM0pyMHhJWXUySGNqTkhXM0Y3LXRhQUt1T1FkWXZlejNuUTJEXzMtdWJOV1VIWTRhUlhmVzhvc05UbGgxdGZ6MWthalhXeW56ZndMSFNiRnRWSHZKb1pyRmtpVUE3V1U3cENUbmlqNWVlbXNpV2ZsWlczZGhCMWs5NHZmSDJTM3YyMVFIWFR1bkNmUmp5Y09yUEJ2NWliM01hSTdiSGwtQlJEWVZMNW9IR0h3eGFlSFhuLWVpZw?oc=5",
-        "pubDate": "Fri, 18 Dec 2026 11:08:04 GMT",
-        "source": "Kotak Neo"
-      },
-      {
-        "title": "RBI conducting due diligence on IDBI Bank's potential buyer Fairfax - ETLegalWorld",
-        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSEN3X2d4blFSN2xEZ19JcUFDek1WTTZfUkxqOUwtNjR4SEs2LVZHaFZKQnotMlJPREt5ejlPOEZqbGFwc0ZybExyOEVpT0oyRVFuZ3k2Uy1idVJmWk9XczFacXVLc3lEMUdrcTFJclpBQkROUjJMV0JxMngxbGxjYnNQai1rUFdRU1lCWDhNemxvMkpEaWJ1VlVlbFQ3dUwyWkhaMTk0ZnR3LUNnVDI5ejBfaEo3ZkZMNGYxVVNwZHFuUUJpbUl5R3ZtcnlOOU5J0gHWAUFVX3lxTE5ZVFNRSGJMNXE0RDdMS05XelppV1JDczhLZ0xyb3lHd0lhaThCWEV0VFdRMWVYQWhCdTgxMC1WTWdlTDg2VC1OUmVCb2pnUFd1cXUzbzYtUFdvZjNBZjNZbWhXd2Rna2Rqa2lrbzlsR05ZRW9kY1h4MnU5TjUyM2VtWWxjLTRGNDFyM1E0Q01CaVM3TGx5VXp1REROUDNKZ2REa3JsOWowTXZtWWRfSFAwaW50Ti0wY0lKOE52RnhBZ3c2MXUtWm5VaTI0dGRVVjVpMjlhNVE?oc=5",
-        "pubDate": "Sat, 19 Dec 2026 03:52:03 GMT",
-        "source": "ETLegalWorld"
-      },
-      {
-        "title": "RBI's new BC framework could raise costs of rural banking, test agent network viability - bfsi.economictimes.indiatimes.com",
-        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxORjhGd2xjSjdKb09Ca29SSVgzS1hqWENRNDZUYmRWM2pUMjA4RllLMk8xODdFbTREclNhWTRWSDYtYjRVMGZ5QmtaWUNFbWc5dmhuMG43Y093aElFY0ZzaEVLQ2JpUDl1dEljTl9USnJFV1dzbTFZWjhnMzVPY0dwbUNyNWJEWE1RdFpCU29rVTQ3Z0xETmlmWXRCOFVianBMbUJYa3hEcWJ0UURnbWFxM2lnRGJJbjBDdkhELWhyMWVYMHlvVG9nRFFxMnlJbm5XSnE4TE44eFQ5N2xoTUxZ0gHkAUFVX3lxTFBuUmU1SVF0Y3pTQzVrNldYazVWWXhaUlJpVHdHelQ2TklkVTJCejh6UzZNYndzVzdMU2kwMGtUeFB4VTZZcm45WnVPV3BkMGt5UHZsUExiOFg0Y3ZLTzh1amlnX3hfdDczTThuUV9GVHktemJRZjhmZHQxN2ZYWGdwTTB3aUJGbmF4T3h2WHpKYXk5NmtySFh5YmFmZkIzOEVLOHhRcUFMZTFzX0pVMGxHTDhyUS03N3YxZndsWUUySGJibC1SSzZYV2VLOUZ6OHRtellnSDFCS0NnMnNCVlFraG9qMg?oc=5",
-        "pubDate": "Sat, 19 Dec 2026 02:23:12 GMT",
+        "title": "RBI penalties raise questions over banks' handling of unauthorised digital transactions - bfsi.economictimes.indiatimes.com",
+        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNbkRBLVlzSHB2OUh5QVQxd3EyTzFIVHR4b3FiWUFaWmRnc2o1RGZNZnB6R3VTT3JYT0pNN1ZnaVRjcnVoWmd6TDlSVHc5Mmd2VHpQWV9oem91aEhQUGRSVDJNX0NWWEFZSlE1dFIzZ1BOTkswUk43RUlRWjNTbXBETnhxanB6VWpyNzJqcEdvZjJMRWhOZnA4YUxmb2xYa0VNOWRCTWU1QWxKc29sRWhGaF9VSUFRZGIxSF9vQV9ZbWtRM2R2OXhiTW94MGxKQlR6ZWtDQkM0b0ZRUHFzcEtUMdIB5gFBVV95cUxOb0xLSUxRa0tDSU1qUTljRXZBQTRoUWZuVXB3ZU9RM3VqOFRLNWowa1Z4b29wdUl4c3luS3hDeXlOTlZpSXlfQTZ1ejZTd1N0Wk9TT293SmpMWlVGTjE4VzJ1bDBrV19xUERKTWg5ZzFGanhYcFJEYWtNeDZXV3ZKWnRqd2xhenhpdUV2bkc3TVV5bnV4Wnp6d1pzSzBpNUF3RHdMaUprcDdzX2JmOEN1aGV6R2pyWjU0dVZfa1N2N3hRVmNaM0ZpazZ1YVZjeWV5YlFsMV96a3JXR0ZSdlZyWE1HeGFJUQ?oc=5",
+        "pubDate": "Sat, 19 Dec 2026 02:26:10 GMT",
         "source": "bfsi.economictimes.indiatimes.com"
-      },
-      {
-        "title": "RBI penalises nearly Rs 6.62 crore on 14 banks in 2026; KYC, customer service lapses among violations - bfsi.economictimes.indiatimes.com",
-        "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxORzAyQXh1UFJUTEpTUFRYY2xWekI3em9RUGo1X3VjM0gyeERnVnF3Q0xJemZkOFdocGJfU095a1AzOFhFbm56WFJ3R181Y25hTUQxTjMwYzhKS1pINEl1MUlIVmJ3d2h5UUtkc2VYMWYwTzlkNzc1RVp3bEdlMHZlOERLVEFzdDV2VHRtcXk5dFAxbURWOXhrRjI5WExQblBLTzBBTmpCOVZ4ZkRzLTE0LXY1OW44bkxkTWtoVTkxWFg2aVQ5SFRHdzNLMzBWdk5fT3FTSWh6NVN3aXNDVW0wdV82dXNSRzBY0gHuAUFVX3lxTE1pUV9QQzlKbmJkemtqSGNrX3NQbVFKeG1DWHNqQlhQelphV3JLWmdPZHNneF9ocVNfUXluRFJpU2VTMlBUYll6V2JwckVLd243RzA4enBYcjNhQmF2cmgwbk5PclN5bDgycUN1em1PdnVZMk53NFEyNkhLVWhsaHJZUkhkMWZFUTBpa2NjU3dHaWFHR29vcFZzbkc2UDZvYno4R1JkdkUwcm5ZWmdRMC1mOUx5djJzdklVdkFGVXVrUHM2OUNfcWJFNl9UQ0VNX0tjTkpKdWVybU1ETnpYM2YyTk81VUoxUHZKSk83R3c?oc=5",
-        "pubDate": "Thu, 17 Dec 2026 13:12:39 GMT",
-        "source": "bfsi.economictimes.indiatimes.com"
-      },
-      {
-        "title": "BCFI welcomes RBI's revised biz correspondent framework, says changes to boost financial inclusion - cfo.economictimes.indiatimes.com",
-        "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPbFBBTWJoVU8wbTVkV1lQdUZEZFM5NjJsUmZyRDZ5a1FDeUNmZVlXS2dCdVF3eS1ncXpiRkdHaXZ3NXM5VGVHQm4xUU5SMGM2aHYwcDJ5bDVwbUNBQUZCWU5hNVFDRTJ6SXFKa25tX2JfVXhld1N3Rjl1T3cyajY5UXg2R0F3QTM3V1ZrV1pJOGF1OEU4Z3FTZFJjMVktUzA4dzYtcmRFdjVwNFFsdDlER2R4SUZGMG51LXRpOGZ2MjA2NnIwVzZuVlRUUjFzakJVeFU4U1NhbHlzT0NJeE5OZENqQXZ2eS1jWUhKT2paYmnSAfYBQVVfeXFMTWxDa0VxT19aSHlwenVidWFMU0FJNk1obGhqRlJMV3NUTkJ4d21XNnRSV3NuQjYxd3Q5aTAwMDRUUWpzTUVDc1VLNS1qblpLaXRSRm1ZWURfcTQ1WEFNYlJvbzNoSzVQeGFDeWlzUVJiQWxtSVFSTXZfQ29KTUs1aURKQklFSkxYUy1GN2V5bXQ2V09aNldDSHVvTGJhUkFRRmdpcWVIZ2tlOGp5bG9wYWNicWJiMXBCV3A0eDNjd0ZzbGVCRXI5UkFIdmVuM1NvQUt5RGJ6TnAzSm43WTNZNTctMFZXSEk5dWJpcng4RFJBMDU5U1pB?oc=5",
-        "pubDate": "Sat, 19 Dec 2026 03:07:15 GMT",
-        "source": "cfo.economictimes.indiatimes.com"
-      },
-      {
-        "title": "Press Releases - Reserve Bank of India",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5vcXhGd0VrMFhoNS1yN3RUQWl3TFhLV2t4MU5KXzVVNmNlUURsQVIxb0M2RTJDaThSeDh2bTYwYXNQQWhfd3BydzFyNGxnU25fMUJxYnoyOFBxcmNPcFRZcW5wQ1MyeXZSQWNhWGltYw?oc=5",
-        "pubDate": "Fri, 04 Dec 2026 08:00:00 GMT",
-        "source": "Reserve Bank of India"
-      },
-      {
-        "title": "RBI Central Board of Directors discuss global and domestic economic situation at 626th meet in Shillong - News On AIR",
-        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPb0w2V1dWZUs3OE5zSzh0cHRmX2dLZDNpejREVHdJaGRvQVhldmVXaWhodVYxTXdWRzdqa1U5TWNnYnNFS053WkJybktNOW5RNG5jandtOXpQTFZCM0lJUVBiRHpZQm9XVy1vdTUyazI5RzVNRzhBTTM0bmg3VUpfcUtKVnFOM0R3RlFUQjNXeEJNeG9NX1hXb0NiWHJHaTZfOUw0U3dMRUpuZXB5TGJBVU5OdUpWLWlHZDlFb0hIN2FwVjdzSXdfWQ?oc=5",
-        "pubDate": "Fri, 18 Dec 2026 13:31:00 GMT",
-        "source": "News On AIR"
       }
     ],
     "EU": [
@@ -42249,6 +42249,18 @@
     ],
     "China": [
       {
+        "title": "China's 10-year yield hits record low, and Bank of America flags recession risk - CoinDesk",
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNVRLZWVySU5YM1RtMTRKX3dOdEFhY3BqZzV3b1VQSHU2VnktMUh0NnFIek11ZkZfVFJ1dTdQVlB4b2lCQ1VYa2YtWWcweWt3NDlCU05Vak9TNnR0SXQxaXFTWGZiZnd4RlZJeEhHWDhBb2lGVU92elc0RmI5X1IxNzRLald2RHVNQS1RQnhmOG5wVW9nLWZmRnYzT2hfcXc2Qnotamd5MUpFSzV6OHpkUE54STJWQ3k5X2tlZkROWQ?oc=5",
+        "pubDate": "Wed, 16 Dec 2026 11:05:11 GMT",
+        "source": "CoinDesk"
+      },
+      {
+        "title": "\u2018China Recession\u2019 Risk Is Back on BofA\u2019s Radar After Over Decade - Bloomberg",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWGo0X3BGdjBNRXF3anNUVlFSTkM4dURZdm5tVVphaC1xRE84dS1ST21iakppa1Jrb2liSldvaWNkZE1DejliekpJM1hoTlVCSlpHM3ZGQTVrNi04RVRCVW5LMzAyOHZuMm56d2Fqb3RrM1dobmlrVnl2T3VzNjIyc1lTcjVRakY2ZHl6RlZKMFNJZ29Fc0JQNTViNnBKRGx4Y0FvMENPZ1RSdVBWRFJhS3NXS28?oc=5",
+        "pubDate": "Wed, 16 Dec 2026 05:52:00 GMT",
+        "source": "Bloomberg"
+      },
+      {
         "title": "China's Borrowing Costs Hit Record Lows: What It Means for Global Markets - Benzinga",
         "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNVXNEOW1UbW4tZC1LMHVlem1makIyV18tNHJ0OVJjbDYtUzVjdmhyZ2ZuN3I1eWhMdVlFVDFaQ01WTFRaanU1RlAtQVNTNW1kbE9JZEpVSmRKdG5pUUg4MXVZTWFTSEpONXBQT1JxY0VteVh0dUdBWk5ITDBRZ2ExZ1NJamhtT3lnaEVlUDBkeWxDSTQ1NXhGNlp0ZnNUOE5uNHY4MEVDczVCQ0tNMlQ4UF9ZOU93YlFtd1ZhalVPLXNjR2d5M0xBSVJFdlNucDkwMS0zdGVNZE4yeVllUWRuZG9tU3RqZw?oc=5",
         "pubDate": "Fri, 18 Dec 2026 15:35:31 GMT",
@@ -42267,28 +42279,22 @@
         "source": "The Hill"
       },
       {
-        "title": "China Is Breaking Russia's Grip on Central Asia's Arms Market - Crude Oil Prices Today | OilPrice.com",
-        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbkltLWs5SUNJdUQtbjhfcTJTQ1phSnUzRmh1MDE1UURWaWgyT0NXdHJiemhGLUd4bXN3Nng0YkVuZXlDaGc0Y0N5bTZjYjZ0S3c2X0lBLWdLSi05b0piR1RLRXo4VTk5Yk9vMjdrZkY5bmRkbmJydUdiZnl6OTh5RnlXVzJ0T096MjBudHVOWXphU194LXQ3OF93R2pRNlVMcnJRTtIBqgFBVV95cUxPM1F6bVlsRVh6OW1qS2ZwOFdJSjljeF9TMzh1TnN2XzI3Y1JOVzlTdE10V2JDN0FfRlBOVWh2TGNjN25lQ2hZa25xcjB4U0tPSUw0S3ZFNHN4MDdQMjh5ZkNtTlBmVHFFQ0piaHl1RVFQdmpDTGZ4MGtKd0QwcS1rcVlwX0RPcFFNQ0lkSnVOZUNMZi1qeW4xeXFlakxrd0VaOGdVU2lDa3Z2dw?oc=5",
-        "pubDate": "Fri, 18 Dec 2026 19:00:00 GMT",
-        "source": "Crude Oil Prices Today | OilPrice.com"
+        "title": "Growing in China\u2019s shadow - CEPR",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB0eG90S012S0gwWHFSR0ZhMzNyMUNQOW80dWNWNThOSGNDUExKbGJUNmxUbm5YdHg0VUY2NkZLM3hVdF9lYjA0OTRVMkloWFMzLWgwOFZ2aDI5OUNWVnRlbU1n?oc=5",
+        "pubDate": "Thu, 17 Dec 2026 09:45:40 GMT",
+        "source": "CEPR"
       },
       {
-        "title": "Fall 2026 China Internet Quarterly Earnings Report - KraneShares",
-        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQV21uUzc4Vjk2bjFQejdNS3huUXJEN3V3a1I3cE5zQTRpRlV1bTNxc2dxM0Z2N0pIVU5jcGd6Z2hOa0UzLTFIc2JNbmx5NWd3NXdNZ2VhX25MVm9Vc0RvdC1RNkdHOHJrSy1pUTlURUNKQ3JmeE4zUFo5Q1RYcFZoa184RnVGdDlQWEhV?oc=5",
-        "pubDate": "Fri, 18 Dec 2026 18:49:56 GMT",
-        "source": "KraneShares"
+        "title": "Keeping up with China speed: how markets are responding to Chinese competition - Automotive Logistics",
+        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQb3FNLThVQW42V2RXempDX2w2S2p6a0Y0eUxfRXN6VGttS0RCQUhsSnVuQzktNms5T3RWc1ZyRmhjcUp0dDc0YTlxOTdQVzJMNkZDckVYSldrZ2E1OU83LXVZUWNsaDJpbnlTRTM4QjNkdGQ5UndmdDVFb0QycWtMSHVMa0RUbU1ZZ1Zadl9MZ2taSzROM2dZbkhNUDBNUkFpNUN2a1A1Qk4yYk03Zm9ta05LUDhhZmptNU94dmdtQkJZVVRvS3hDT3Bfd2NSZkFvV2c?oc=5",
+        "pubDate": "Thu, 17 Dec 2026 17:09:59 GMT",
+        "source": "Automotive Logistics"
       },
       {
-        "title": "China Returns to Fiscal Austerity With 2026 Growth Goal in Reach - Bloomberg",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcnpOSENxQ3NYUlhPUWh4bDJHUHMyQW0zZU9BVUxEdk9Ud1NmTmdqVGQ0MkNCbUtqdDBhTDM4R1Qxc0FkQ0VUaG9vWFZUaHNyZDExSVlvS2pKRllZUjlrY0MxQ01ZZkpERkJCRUtwZHZLTTBOdjZkSGxuSEgzcElPOHl2YmdONGlwb3hLOEEtcFZxbTVnVmpNRVlicWV4MDU1bk5IS2lMVF9iejUyMUptUEVWSUJZUQ?oc=5",
-        "pubDate": "Fri, 18 Dec 2026 10:39:25 GMT",
-        "source": "Bloomberg"
-      },
-      {
-        "title": "China Introduces Measures To Promote Yuan's Global Use - Forbes Middle East",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMm5LaUQydFNOLVQ0enUtSWxvMVBsd2dvYUhKcnpDYjdPamJfSTJESnlwaGFQWVJ4RXQ3SXZNQ1BISjh4cGc5RlFvR21NWHd6QUdNbkhkekd0SXpMX3JhakhZNDM2ZFFKQzJUR2xfU0dscWlpM0Y5cUFyWnNtZ25ZYVNpRlF5MWMxekZNaVl5NU9zOXd5dDJlRm5penN0NVJJ?oc=5",
-        "pubDate": "Fri, 18 Dec 2026 13:06:44 GMT",
-        "source": "Forbes Middle East"
+        "title": "China risk, AI bubble to weigh on markets in 2027: Rockefeller Capital's Sharma - CNBC",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNb2lBMHV2WUVPbkZZMTlYRmprVTBLSTBEVm0xUVVWUm01dTZCUmlUZmpxeTY2S25tTGFkV1pyR2J5VGhGNHlnWFlQQ0pIUUpPai1QR1hnYWdkQ0I4Q3ppMVQ5ZGlHVXp6MW4yZERsZ041XzBDcmo3V2k0N0RKNUtMVDFic2xsV21ERjBEYzcyU2FKbmFfTUs3WHNjbE96c1BTVkhQR0thNjVickQwU1p3b0JXS1FwSEk0VERN?oc=5",
+        "pubDate": "Wed, 16 Dec 2026 13:41:00 GMT",
+        "source": "CNBC"
       },
       {
         "title": "Nvidia leads semiconductor stocks higher after China says Trump vowed to 'cooperate' in chip sector - Yahoo Finance",
@@ -42297,40 +42303,22 @@
         "source": "Yahoo Finance"
       },
       {
-        "title": "Nike Struggles to Regain Ground in China as Sportswear Market Shifts - Modern Diplomacy",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSFJodElrYWRPSWVZVW5wek9kTVFBTDRhUjVDd0dsMXk0d0lNREJoYXRtS1QxVFlfczA1bERoZVlQUk9hWVYxcjU0dXQ2Yk9RVU9lUTNsMkdXS041WHRsNm9EOERqZE5EZlAtUDVCZ1FxT2tQa2RrQWpsU3d6VWJISmh6c3lfOU5fUkhOSEdjTGxhd3BzeGhSN1ZFdk9MQjl2bGE3Q2FXOElQUTg?oc=5",
-        "pubDate": "Fri, 18 Dec 2026 15:50:57 GMT",
-        "source": "Modern Diplomacy"
+        "title": "AM Markets Need to Know: Burry pivots on Nvidia, China car ban advances, and more (SPX) - Seeking Alpha",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYXRGTUJqMUFQSW5LXzdmQ2k4YlowYTBRdVVvalNHeUVFUmZoNVVuR2t6cUxJVzRtUmJTRXNicG1nNHVvRWdWTFNiMl82UlBHZUNuM1NnZTZuWUR2NEttQ3d1aUZIUjd3dmpTODI2RGVEVlNHMHMzSTEyZkhCR1BCUDExZjhmekloWXpiZ2s3RXcyNXUwWjhYWkN3MW04R0VKZHJlazFIVUcwZGdreGdqcV9CNlBtUVU?oc=5",
+        "pubDate": "Thu, 17 Dec 2026 11:04:12 GMT",
+        "source": "Seeking Alpha"
       },
       {
-        "title": "China Is \"Growing Old Before It Gets Rich,\" and Its Long-Term Stagnation Poses a Competitiveness Test for Japanese Companies - BigGo Finance",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBpMDRCZjlGT1EwTUpzbFJ2ckNBTmNndTY5Ny14NEgxZWJwbkdzamJ1SWxsNFdDS3M1b1J2S3FNeUgxZWhwNVhyMVU2QUMwdGxpSnFTZmVTWEt3TkdXZXAza0drUGxEa29ZMjZmRmRCSmFBRDJLNXc?oc=5",
-        "pubDate": "Sat, 19 Dec 2026 01:55:00 GMT",
-        "source": "BigGo Finance"
+        "title": "China, Poland central banks lead gold purchases as some nations offload reserves - South China Morning Post",
+        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWDB2SzF4ajFHQUk4aDZIWDh0WmFsT1FaQmMzZlJZai1ndlYxY3A5QlcyUjB6Q1ROVzFNN3NIX2VGdGJpdWp1U213WlZUdEYyd3dtMDQ1MXppcmd4VGtiVFpLZnJieEdmdlJHd3ExZ2dnWDhSNTVOQm5ZandTcF9tRGY1eWtGeTdTTnlHVUZFMmVRd0V1c25Na1BjU3NVNGV1aWlya1NIYnc0Mm9adWJyX2l3QmEwcmRxTXJGa2szSjQ4NFRuRFl5RVUtOC0xM3lyNDVvdlBn0gHWAUFVX3lxTE9FZ3hpVGN6NUlYOFVLbW5DYWNDd0NZaF9jWThFVUljZ2U1cUtGS05JYTBPVGxHODJMX3V5RjdkT2p6NGlkWld4eFZpUGE0RmhyV1QzdVRQNVdCdnd5MHZWWXVsMVF3NmplaGZ6cG1ybi1Jd2ZYMkN4YnNTaTVTOFY1bnB3SlNabTJUMnlBZGVOemc5cGJ2d3RJSEJFY21iSm5XUXYzODcydlcyODRzLUhvdXZBSURaNVROOWNrNUZBYzdaTkVEdTI1WWNicll2MnFNeWJWWXc?oc=5",
+        "pubDate": "Fri, 18 Dec 2026 01:00:09 GMT",
+        "source": "South China Morning Post"
       },
       {
-        "title": "Nike faces uphill battle in China to regain appeal in shifting sportswear market - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSzZqWF9UU1JwUUM1R05hYWowTERJX2Q3WjFyS2pUdmkzMHB3aS1NRnViUXMxRFo5MnZXMmlRVUdyY0ZDVEFOdFpOSmx2cGEwUkc0Sl9KUVFOSm5fTlljQ1U1bTh4a1VMZEc5SzBzeFFQcy0zM2JKYlhPMklfUnVKOGlEWldVcFgtQmNlTlVVN29YWUY1ajdiVUt1ZXphSWV2clFhaHM0Qi10cVUyZFBNd0FKYVlvY25XeFhJT2QwV0o5bjlaVm4xaXFjZmU?oc=5",
-        "pubDate": "Fri, 18 Dec 2026 16:38:34 GMT",
-        "source": "Reuters"
-      },
-      {
-        "title": "Nike has a China problem, a discount problem, and a much bigger turnaround problem - Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPVk9VbHZWeGhzRzIyekJJZ1VrN3NfTzNNLUJMRjIteDFocU14dkVLMXpnSjRXSDdFOUd1U3N5b3F2SzJqdS1KWkFQVlh0OV9kRWNPY19QMHNna3VjV2tSQmFvNEJ6bmh2X0YxYTY1bXVJWWZvWnlVMHVtNDhTbEJ6cXNsbUpZRWVhaUtMMWpESXlVX2E1VHZGTzc1QUZmbC1kaFVZRlFDRG8tNXZnR211YXozT1AtWV92NFRzblVKeUpiVkdaTldFTG85RHd3ODZIelBoLS1tNmZXLWU2?oc=5",
-        "pubDate": "Thu, 17 Dec 2026 16:51:48 GMT",
-        "source": "Yahoo Finance"
-      },
-      {
-        "title": "Behind China's renewed push to turn geopolitical turmoil into yuan gains - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeGp4STNKSkVmNWU4M05ob1NPVmN0eW52U3JXSDhOZWNGRzh6VFBKX0VxMHRYVThaZnpMN0NKdkRKTTJMcmZpWDJsZTA5ZjRHTVA0Um5qNEZiRURVMUdkVUdNdDk5Z0F4ZUFKRkI0b0JXbWVHcGZ3cmtPaHp0ZTBaOFlvS0dfZHA3bEpZWmRYakZhWVQ3aFJTY25xMG5ZTC1CUlhpUzF5U3EyRTUxbXduQmdEak1QdDVhZHlRNmdB?oc=5",
-        "pubDate": "Thu, 17 Dec 2026 23:05:00 GMT",
-        "source": "Reuters"
-      },
-      {
-        "title": "Lam Research Is Still Nearly 58% Off Its Peak After China Curbs\u20141 Hedge Fund Split Explains Why I Can\u2019t Stop Buying at $200 - Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbVgyOUZsVHI5TWk0VnFOcE5DaDZjRS10TVhZTUZFajl3U3JKNXNxQjgzSWdBU0t0Qm5qZkZMY3JoYkpvQjBva2YxX0szWkVJTVNZVm44TVdUbmtGTHN0Qjh4M2hkRUhCTlgxYURnQVBrMmplTTkzY21SVzl0MlB6S3FtUUt5a2lnSjNJZDVYY0E3VE44eTJVZA?oc=5",
-        "pubDate": "Fri, 18 Dec 2026 13:47:46 GMT",
-        "source": "Yahoo Finance"
+        "title": "Can India\u2019s push into developed markets strengthen trade ties with China? - Global Times",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4tOEZKc1RxZS1VaURiRmt6c1N5dVQyeE05dTVUYWtBdVpxQjNOTVZaRVRRMzh2UVhidWRuVFhuTTVha0FadG5pWnk5OEdnNENZcl9lajVkSzRqZnUyc3EzckZB?oc=5",
+        "pubDate": "Thu, 17 Dec 2026 13:11:00 GMT",
+        "source": "Global Times"
       },
       {
         "title": "VIEW China markets surge as Beijing unleashes 'national team' - Reuters",
@@ -42339,22 +42327,34 @@
         "source": "Reuters"
       },
       {
+        "title": "China Returns to Fiscal Austerity With 2026 Growth Goal in Reach - Bloomberg",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcnpOSENxQ3NYUlhPUWh4bDJHUHMyQW0zZU9BVUxEdk9Ud1NmTmdqVGQ0MkNCbUtqdDBhTDM4R1Qxc0FkQ0VUaG9vWFZUaHNyZDExSVlvS2pKRllZUjlrY0MxQ01ZZkpERkJCRUtwZHZLTTBOdjZkSGxuSEgzcElPOHl2YmdONGlwb3hLOEEtcFZxbTVnVmpNRVlicWV4MDU1bk5IS2lMVF9iejUyMUptUEVWSUJZUQ?oc=5",
+        "pubDate": "Fri, 18 Dec 2026 10:39:25 GMT",
+        "source": "Bloomberg"
+      },
+      {
+        "title": "Nike has a China problem, a discount problem, and a much bigger turnaround problem - Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPVk9VbHZWeGhzRzIyekJJZ1VrN3NfTzNNLUJMRjIteDFocU14dkVLMXpnSjRXSDdFOUd1U3N5b3F2SzJqdS1KWkFQVlh0OV9kRWNPY19QMHNna3VjV2tSQmFvNEJ6bmh2X0YxYTY1bXVJWWZvWnlVMHVtNDhTbEJ6cXNsbUpZRWVhaUtMMWpESXlVX2E1VHZGTzc1QUZmbC1kaFVZRlFDRG8tNXZnR211YXozT1AtWV92NFRzblVKeUpiVkdaTldFTG85RHd3ODZIelBoLS1tNmZXLWU2?oc=5",
+        "pubDate": "Thu, 17 Dec 2026 16:51:48 GMT",
+        "source": "Yahoo Finance"
+      },
+      {
+        "title": "Beijing urges officials to \u2018move quickly\u2019 to keep economy, markets stable - South China Morning Post",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOd2hzR1BaMGdWQl8yZzRpWUdJN1dZWFZ1ODhKMWc0ZTl3TUprLXlSMXRjRXBhQUxfQXNpZmtRVkpDMmxRWHFMT1UtbVVGZFZxSmZGYWZBcml1TDllQjZrOHBta3NTWmJ5aDg5dFBSdjFtTFZfNU9oNkd0R1QyQVBEVkZLVk5sTmpfYzFNQjVELVpxd1VhZjJWTDZ6QV91Y2hZSENVaTdoWjdEamQ3MlZnMmZ1WFVuQW52aU82bnVnMjfSAcABQVVfeXFMT2VwSVk0RlFwUERWSks2R3VtVVdUcWg1blh1MVYwSWV1Ykw0YmFfTmV3a25HVWF1c0RBeXlMeWdLWUhaNnlqaDRDM2FKQ29DamhGS3ZLV1habFJyenRhTTBPZFBzdXg5MUtqOUVLaUd0SUlzd1pwcE53RGpRaF94ZG5ycGJwOEtReVRTek5VdmJ4UVhmYVczQURsTDZlRFBrWldrVHBTbUx2OUpPcFFlbzlZRXJtcE1DVmROUW9WUjh6?oc=5",
+        "pubDate": "Fri, 11 Dec 2026 13:12:19 GMT",
+        "source": "South China Morning Post"
+      },
+      {
         "title": "China seen holding lending rates for 19th month as Fed tightening looms - Reuters",
         "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQX0VKZ1dQZnNsWjQ1Y2M4dVhENk1Dc0JIWGFyengwZHJqTnNlcU5PVFB6VU9iMG5fUnlHajItVTlPT2NScTlLZE5vaGdWS0lidTNCamNnWG9RWTlOOFFHRzJld3JMSXNIZXlYcHM0SXRjWVlRdDVSZUltUFdOeW5nYW1XRXpCajBYYWJfLWpoTVJaUU5NSzZPY1ZWWW9MVnRRbHh6SFNHV0IzUjNsYTdFWm9RQQ?oc=5",
         "pubDate": "Fri, 18 Dec 2026 05:20:29 GMT",
         "source": "Reuters"
       },
       {
-        "title": "China unconditionally approves Mercedes-Benz's new China JV - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSU1kcnJWajdnNWVxM0tNS05SOUJpLUhSNjRDMHhDYTA5VnQ2WmdBSkNTSVJyS0c3Z3luUllPSlpGUVdqbjVibXFITkhGeURnT0s5WXFMczl3TC1PUGZ1ZUJORTI2TmxaUERQVUdlT1lLTDV6aUl3QS0yZGozZDNOQ281SUtFbWdET2c0bnRnT3Z2M3pfWG9PV1prak1OUHNtUjlfZ1BRR0RhUQ?oc=5",
-        "pubDate": "Fri, 18 Dec 2026 09:23:14 GMT",
-        "source": "Reuters"
-      },
-      {
-        "title": "Micron slides as consumer market weakness, looming data-center regulations cloud outlook - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNN1hBazB1UW96RGNvb251T003bTlOZ1Fkcm05S3NneTVqT1VnNmRTeUdvVVoyU2dUNjA5RnpGZTFMVFZGelBpRW5xdU15ZS1teXh1Qlo2bTlOeGxwUERheDVfNlpYdHhWa0ozSFBhM254NnlPdERScTdwYlF6WGhUTEd3UU9qRE02a3YtV3J2dGttM3JUa0E1Mm5NRk0zQkVQbnlHVVdUMWVkc285UTlwMkR3?oc=5",
-        "pubDate": "Fri, 18 Dec 2026 14:55:35 GMT",
-        "source": "Reuters"
+        "title": "China\u2019s PBOC Adds Gold to Reserves in November as Prices Slump - Bloomberg",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYm1sU3lYcXBrOXNIRUZoeHh2TTZpY2dIekZWVmxHcHJtT0Y0VkFxR0tFVkJDckQxbklqbWFidVZPYm9pTmVtTk5NY1RkMDBxOW96S3Z6dldKR1VHTlhsZFVBY0NiME9Mcmp2RjZpRVNDRVhBX0RXcE13akt1eEt6Ty1lVldzSzdESE9yRFRoSi1Zc2laelBqd1pqUGdsWkNlbEdIck5fWm9DZXpvNFdFeFRhRQ?oc=5",
+        "pubDate": "Mon, 07 Dec 2026 08:00:00 GMT",
+        "source": "Bloomberg"
       },
       {
         "title": "China's new measures to promote global yuan use - Reuters",
@@ -42363,17 +42363,17 @@
         "source": "Reuters"
       },
       {
-        "title": "Ban on Chinese cars makes US auto market envy of the world - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNm12dHNGQVNVNzVWTms5SXJsdXFzQko4ajJXb09rbFRpd2V5bVpLeFFrLXVtYmFIakR2M2xqcGRmRTVDRGs1Y2JaUUVRRWxzcjduQXRsWHExVUtyQ3NLTVAzNHROYVZMVGwzcTNGSHllMDl2WlZvbXJ1blVtQzhmZzJEb05DSkZxd1JiNmZ5M2pUNGJvVmRCQm5WOXItS3hGS2ln?oc=5",
-        "pubDate": "Thu, 17 Dec 2026 19:46:00 GMT",
+        "title": "China cabinet calls for greater role by 'national team' investors to steady sinking markets - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSFgzSVB4VzlUMGw5WEx0UjZrWkFZc2tnRVdlaFF4UWNUQW5IRWwtSjB6aXBENzl1dHhFOGpySE1Kb0xac3g3YU1RMDVPVGRHc2FPcUFaSmJNYWRBbm1qMlo0V3BpQS0teFNJMnAtYy1RQjlZemlfV0FVZW9tZ05MQlY4cGdYd3g5Wmp2cXhsdjhOT2ZrMEYzaWNmSld6WEpvS29VWW4zVm0?oc=5",
+        "pubDate": "Fri, 27 Nov 2026 08:00:00 GMT",
         "source": "Reuters"
       }
     ],
     "Middle East": [
       {
-        "title": "Oil set for weekly gain on Middle East tanker attacks - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRGFOOHpaOFAybGlaRUMyUzNCbk93Si1pY0NGajZCbVFMaG9rWFI2dlNPRHNORmxWVTZFUC1KaDRZT19OeGx5Qm1ZcE44YnZ2NXpRQ0ZlV01YcmZEbHZTdS1UMHJncGNTTUphckxkN0E1ZWxHb1ltTkFSS3BwSURlbkU2SkdQQVM4ZVdVYWw5OWFBM2p2a1hlWjltMGJRVVZ1bDJFV0tfYlV0akxx?oc=5",
-        "pubDate": "Fri, 18 Dec 2026 20:23:40 GMT",
+        "title": "Oil prices settle up 4% as Middle East tanker attacks fan supply concerns - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk?oc=5",
+        "pubDate": "Thu, 17 Dec 2026 12:49:58 GMT",
         "source": "Reuters"
       },
       {
@@ -42401,6 +42401,12 @@
         "source": "Barchart.com"
       },
       {
+        "title": "Oil Falls Further as Global Surplus Prospects Outweigh Hormuz Risks - WSJ",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNODNPbTlrTDk3MmROaUdxTnNzSjZXNjFaR3VDMWZwMjlWMDh4NksyUUZBYVBfUWp0R0Z0WnZtcGVzVDQySW0xa1R6QTNVbzZWNmphU19sTE9PaV9vaXVVMlBCcW05RlVrNzRtTGI3NGVKTi05cWRETE1pSTFvZFBja2FHVEJyenhkR3N3SXFWbVBPdVZiUWZfVThnZEN0NTQ3WWtxVk05aWF3WlJm?oc=5",
+        "pubDate": "Tue, 15 Dec 2026 20:57:00 GMT",
+        "source": "WSJ"
+      },
+      {
         "title": "Oil prices rebound as Middle East tensions challenge supply outlook - Oil & Gas 360",
         "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTURva29ENjBKaFpONVhYVXlteFpFNlRSVUN3YVhPRnRPVmU5Q040T3dhSGEzcVNaY0N0VVlmSEpjUDZLUndmZ29tRTIyZTJORnJxODlvZWY3RGZiUENOM2FIUHhncWZCQndMSWpQWmlrTmViZFh3S3BLWDlGSnI3ZVpJcDZWMnM2TnVLVW5HLWZ2cnFJaGJLbVBnemdjUQ?oc=5",
         "pubDate": "Fri, 18 Dec 2026 18:25:19 GMT",
@@ -42413,22 +42419,10 @@
         "source": "Marine Link"
       },
       {
-        "title": "Oil Falls Further as Global Surplus Prospects Outweigh Hormuz Risks - WSJ",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNODNPbTlrTDk3MmROaUdxTnNzSjZXNjFaR3VDMWZwMjlWMDh4NksyUUZBYVBfUWp0R0Z0WnZtcGVzVDQySW0xa1R6QTNVbzZWNmphU19sTE9PaV9vaXVVMlBCcW05RlVrNzRtTGI3NGVKTi05cWRETE1pSTFvZFBja2FHVEJyenhkR3N3SXFWbVBPdVZiUWZfVThnZEN0NTQ3WWtxVk05aWF3WlJm?oc=5",
-        "pubDate": "Tue, 15 Dec 2026 20:57:00 GMT",
-        "source": "WSJ"
-      },
-      {
         "title": "Weekly Graphic: Oil Price Fluctuations - Geopolitical Futures",
         "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB3LXBHbXdCTGxMVkZlRXhaNTZRdmtMZXhzSDRQdnpXR244YVJXemszRUx6UURxWkY5ZXpuSF9HSUVESklIdkhHWXZIMDZKWklPcVRCWVpMQ1FHLTlFdDNDZEhTLTJoS1RNTV9KYU5Nc2dXa2FwVFBIN1d3?oc=5",
         "pubDate": "Fri, 18 Dec 2026 21:11:11 GMT",
         "source": "Geopolitical Futures"
-      },
-      {
-        "title": "Oil prices edge upward after biggest 2-day gain in 3 months - Transport Topics",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1odGNlV2RIQ1ZOTzZ6dERaNlgzWFhyX3VvSFg4bExHQmVEQnN6RTFmQmo4NEptSUxVM1U1SVRsNXNHbGgxaVhxazQzOUNkQU9Oc2JlYTNIMkZjN2dmSXNhOGNzeVZzbFVZaEdvM0VR?oc=5",
-        "pubDate": "Fri, 18 Dec 2026 13:24:56 GMT",
-        "source": "Transport Topics"
       },
       {
         "title": "Middle East Supply Concerns Underpin Crude Oil Prices - TradingView",
@@ -42437,22 +42431,28 @@
         "source": "TradingView"
       },
       {
-        "title": "Oil prices settle up 4% as Middle East tanker attacks fan supply concerns - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk?oc=5",
-        "pubDate": "Thu, 17 Dec 2026 12:49:58 GMT",
-        "source": "Reuters"
-      },
-      {
         "title": "Oil prices rise as Middle East tanker attacks revive supply concerns - CNBC",
         "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1Dd0RjX2xVVXQyQ0pHcjFiQy1ULVhPZGZoSlZPOGE1WDlyb1E1ZTVyUjh3ay1Ic0FlbE1lemNocURYb2NOLWgzVklPamZSSlNvRU5hVVpQNHpCbG1jcTk5TUhNNThEczBQRmV1VDhYZkwwbGxQejRoatIBfkFVX3lxTE1OVTBHWGRkUEJJQW1FanVOVnM2UTFnN21hVnZzMmRWcDZIRlF2anY5YWxyVGFweTl5WmRzYmlmcGpCTDg2WjM5UzhQZE4zdFZfZEI4VHJwZzlUcFB0Q1VtRktpS1dKcGMzSGZuclpTc0ZsM0N2cVRDdDYtbUM2UQ?oc=5",
         "pubDate": "Thu, 17 Dec 2026 02:37:00 GMT",
         "source": "CNBC"
       },
       {
+        "title": "Oil set for weekly gain on Middle East tanker attacks - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRGFOOHpaOFAybGlaRUMyUzNCbk93Si1pY0NGajZCbVFMaG9rWFI2dlNPRHNORmxWVTZFUC1KaDRZT19OeGx5Qm1ZcE44YnZ2NXpRQ0ZlV01YcmZEbHZTdS1UMHJncGNTTUphckxkN0E1ZWxHb1ltTkFSS3BwSURlbkU2SkdQQVM4ZVdVYWw5OWFBM2p2a1hlWjltMGJRVVZ1bDJFV0tfYlV0akxx?oc=5",
+        "pubDate": "Fri, 18 Dec 2026 01:58:00 GMT",
+        "source": "Reuters"
+      },
+      {
         "title": "Oil Prices Pull Back After Two-Day Rally but Remain on Track for Weekly Gains Amid Middle East Supply Risks - EnergyNow.com",
         "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVGFnSW9ldDBzZkRIbHlHaFRKbWhTQTV5TEJaRTF3enBLN2dQWFFzenRPeXplZHRwUHlSRnk1UzlLM1lEWHlMeFNCQncyek9uU0RPcXJGUzFpekl0aThscjIwYnJ2OFBSYTl2YXNKNU93N2ZKZkZBYXBkTkFYNDl3T1hWcDZXNkJOdTgyTDRjYlBDbWlUS2tTUGNlZnRtUWdGZmNhczliTHZBTklrd3Nxdm1sZHhUOTRXRnR3cS1rUEVYeDZSWXg5b01qTERjMGhCUDRaRQ?oc=5",
         "pubDate": "Fri, 18 Dec 2026 11:32:00 GMT",
         "source": "EnergyNow.com"
+      },
+      {
+        "title": "Oil Extends Rally as Iran Steps Up Attacks on Shipping - WSJ",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcnJfWENLRC1GX0NpQS15S0dfWWFOeXJScy1FNWZBamZhd2lLUXcybm9HTDFER241V0M5Zlk0bTVKVGF5SndLWHJValRoY21MVVVVdXR3dHIzdGEzQWxNZERIYzd0NVloYXMzczh0emZGRy10T2xXdE1ZcTBXLV8yWDBrZ1huUHpXMWFBeW5RbmFCTDIyUDZ3a2Y5b0RINmhYVXNfNmlEOG1TLXozTkpaTmx2X0FMTmtfcEZ2akZrUmJrS2Vh?oc=5",
+        "pubDate": "Thu, 17 Dec 2026 20:39:00 GMT",
+        "source": "WSJ"
       },
       {
         "title": "Oil prices rise 3% on Middle East tanker attacks - CNBC",
@@ -42463,7 +42463,7 @@
       {
         "title": "Oil settles 3% higher on surprise US crude draw, Middle East tanker attacks - Reuters",
         "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRzFmcW5ReEdUZGVLa0lmQ2M3VkdBNVNMbWRFbElVdU5kSVlJODcwbjdEUElyWm9QT3FkUktsQ0JGUXl1UTVfaGdtVEY1Z3JfbXVhVm9lQWhTVTVGdm9zYlFLUjJuWjRGRTBUQllzSEFUbm5fN0hMNHk1cmRtX1dnNVdyX1QzYUw3UW11elRILUkxS3hlX21V?oc=5",
-        "pubDate": "Wed, 16 Dec 2026 23:36:48 GMT",
+        "pubDate": "Wed, 16 Dec 2026 02:09:53 GMT",
         "source": "Reuters"
       },
       {
@@ -42479,24 +42479,36 @@
         "source": "CNBC"
       },
       {
-        "title": "Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz - CNBC",
-        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBrdGcxRGszQmVzWG1EQ1MtMml5TVNsNzZOd3dDQ1YwalkzREtNTDhVeDhsZUVZcVhiUm5xNzZRbnZyZU9kdThmZWhQemdnb3FQSndOUmN0dGtOWU8tdDRUXzF0MjFkb0x6OW82OHJidWlvNF9vUzhqUG0xZVTSAYIBQVVfeXFMUFVTeHdfazNlRFZGUmoyWVczLVViSWJic2JlNUZVNF9yZF92Wl8teE15WkNOcWM5d190OFZ5ckt0Z0gzRThGRFFqbjg4MDZVR29BZUJZdXAwcFcyR0NMT0F6SVItWk5kN1FYSElZbVZNUTlvbEVyOUVHLUZWMG1scTBkZw?oc=5",
-        "pubDate": "Fri, 18 Dec 2026 09:54:53 GMT",
-        "source": "CNBC"
-      },
-      {
         "title": "Oil slips but Middle East tanker attacks reboot risk premium - CNBC",
         "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5QMUJKaVdOeEdpYVdBaGRhWjdKN2dsa0RQYTZhaFVBZ1NVSUlPTEJ0SnJUbmRveXBjRTdGTktsYjZaZWRjVUhlNEJRdnZrSHBleXFtLUZNUGxUai0tczBOVWxSUy1sQU1UVkJjazR2RUpIVjdrQTJuWdIBfkFVX3lxTE5WazFOd1AxZXpLMUtRRDZSS2tzaGx4bWJTaTZmNV85dTNLWV9OdWVFVGZWamRHTllwYnZlTmhNem9Ed2VnNWwyWk1SQTBqZnVqTEVKbUVIX3JNU3JxY1A3eE5EbFJlb2N1T3ZvZThEN2VFVzBKRGpZZjlmSjVGQQ?oc=5",
         "pubDate": "Fri, 18 Dec 2026 02:11:00 GMT",
+        "source": "CNBC"
+      },
+      {
+        "title": "Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz - CNBC",
+        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBrdGcxRGszQmVzWG1EQ1MtMml5TVNsNzZOd3dDQ1YwalkzREtNTDhVeDhsZUVZcVhiUm5xNzZRbnZyZU9kdThmZWhQemdnb3FQSndOUmN0dGtOWU8tdDRUXzF0MjFkb0x6OW82OHJidWlvNF9vUzhqUG0xZVTSAYIBQVVfeXFMUFVTeHdfazNlRFZGUmoyWVczLVViSWJic2JlNUZVNF9yZF92Wl8teE15WkNOcWM5d190OFZ5ckt0Z0gzRThGRFFqbjg4MDZVR29BZUJZdXAwcFcyR0NMT0F6SVItWk5kN1FYSElZbVZNUTlvbEVyOUVHLUZWMG1scTBkZw?oc=5",
+        "pubDate": "Fri, 18 Dec 2026 09:54:53 GMT",
         "source": "CNBC"
       }
     ],
     "Japan": [
       {
+        "title": "Bank of Japan raises rates to 31-year high, signals more hikes as yen risks mount - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcUZ2RDNfcXZPbkpRem55UzRlSEpneTh0T3JTem02dnRpcXJRMmllY2FlZGc4RG9yeWhzenFocERYdUc5X1h0ZnhaU0hsay1lUFV0UHcxYnhLWFdWMWZBUWd2ZjNTQ09vcXRITVVVYm9pWGMzZW5kNDQzZXpYcmpzM3Q5RlhJTS1FU2NhVU5uTmFmQjFDVjBTWW0yMk5fUzQ?oc=5",
+        "pubDate": "Thu, 17 Dec 2026 21:02:00 GMT",
+        "source": "Reuters"
+      },
+      {
         "title": "Japan hikes interest rates to highest level since 1995 - Al Jazeera",
         "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbmlOY0lRTWRtSkhyenlFQ25JcVgzTm80Y1N4bVhmNzhUOFF4OEdJYnAzcDY3ZUNibzFJRFA5RWFCUlppWnNWOERrQzk0blFvTmdXMVNub2s2anAtYWpPdUh6aVplV2htanlubW04bVJ0Q0tQZVk4cUNZcEdMRzF5c002OENQSlVUTkg3R19paC1JM0FzRDc5TF8zeW8yRnVI0gGmAUFVX3lxTE5RSFFYWXNTZFEzQUlHX0RleDg2VkdnUkc3QTN3MksyT25uTWVxZGtjZEJJU0xiVV9wUHFfN3FkaTIwX0JMWlhkeEFnc3RqRFkxbHlxQW1SazFEaEJ0U0NXSlFGdWpyRklrXzBndjFsQ2lhZDh2OFN6S2dxTE50Y1NsR2kzWks2bUpiWExTcno1dTV1OHRkWWVnZ0N3Sjl1Y2lEMjlkR2c?oc=5",
         "pubDate": "Fri, 18 Dec 2026 15:34:01 GMT",
         "source": "Al Jazeera"
+      },
+      {
+        "title": "Bank of Japan raises rates to 31-year high - Financial Times",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVWJnNno3RS1BcDFyT1BGRnByclMtYkpidVF0ODIyU2VtSjBmSV82Y2pORkIzakhJbzRrZWNWRzZDTXBMS095c2xNZ0l3OWs0VTk3YjU1RG1fUUlGYUFsTi02N083R29qX2dJU085azlxUkhhYUE2ckVlSWxvbGZjQ2hVMkU?oc=5",
+        "pubDate": "Fri, 18 Dec 2026 09:04:53 GMT",
+        "source": "Financial Times"
       },
       {
         "title": "Bank of Japan Raises Rates to Highest Since 1995 - WSJ",
@@ -42505,34 +42517,16 @@
         "source": "WSJ"
       },
       {
-        "title": "Bank of Japan raises rates to 31-year high, signals more hikes as yen risks mount - Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaGVJcVhtMlpmdlZlVUtFQzVXdlVXWkMwRlluVDkyUDVsVTRSQ1UwZE5wOUlZYV9QaDdnMEZrTXRlbG1JYUlEejZDb00wMEl3dXZGWEp2Q0gwQVZ1bUwydUZrRFdSdG9KZWcyeDdNS01QNHlqTmlteVBYLWU5STdnYkFGR2hJWDZla2wzQTY0ejRidi10?oc=5",
-        "pubDate": "Fri, 18 Dec 2026 09:15:15 GMT",
-        "source": "Yahoo Finance"
-      },
-      {
         "title": "Japan lifts interest rate again, ending the year with most hikes since 1989 - BBC",
         "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBBTWlBLV93QjY4Yk9Na05Qb3o3elozQThwbGJqelFGcmR4NkNlZkVqVGVxNzFmZWVKRi1wc2I5YUk4WlBhYmlud1lxTDRnVl9BaHFXLTFET29MQWc?oc=5",
         "pubDate": "Fri, 18 Dec 2026 08:12:12 GMT",
         "source": "BBC"
       },
       {
-        "title": "Bank of Japan raises rates to 31-year high - Financial Times",
-        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVWJnNno3RS1BcDFyT1BGRnByclMtYkpidVF0ODIyU2VtSjBmSV82Y2pORkIzakhJbzRrZWNWRzZDTXBMS095c2xNZ0l3OWs0VTk3YjU1RG1fUUlGYUFsTi02N083R29qX2dJU085azlxUkhhYUE2ckVlSWxvbGZjQ2hVMkU?oc=5",
-        "pubDate": "Fri, 18 Dec 2026 03:00:05 GMT",
-        "source": "Financial Times"
-      },
-      {
-        "title": "BOJ Hikes Rate to Highest Since 1995, Signals More Coming - Bloomberg",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSDd1MEducnAwdXZYVHRYQ2JQUkkwRE1ES1FOQjlMX0l5SlNwRTk1RThuM0NlQVdtSjJQdU5fR3k1YkdhSzNGNlV0OWpSNnBsQ0MwN1dJMmxvU3VxMFdUcjVVTFpSVklJdlRldERkTXoxUHRYRjB3R05QWWxUOW1kbU8zQ00yN3JJa3JFUGgzNXhPcm15MEhPdGJSdmFHZEl1RTF4RFUwNFJFQ0E?oc=5",
-        "pubDate": "Fri, 18 Dec 2026 08:47:51 GMT",
-        "source": "Bloomberg"
-      },
-      {
-        "title": "Japan's historic rate-hiking year targets inflation - Axios",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1RUjhJcnJfdFlkYzZIZjExc1VrOW5PM01NVVJEaTZaMW42cFpqay1yaC16ckhsQldoNWpFRk94M3RXMWVsTjAtSDYxLV9xVEdFUkMtQWc1WHZLc0c0RHo5UVRRR3dTR2plR29ER21n?oc=5",
-        "pubDate": "Fri, 18 Dec 2026 17:17:36 GMT",
-        "source": "Axios"
+        "title": "Bank of Japan raises rates to 31-year high, signals more hikes as yen risks mount - Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaGVJcVhtMlpmdlZlVUtFQzVXdlVXWkMwRlluVDkyUDVsVTRSQ1UwZE5wOUlZYV9QaDdnMEZrTXRlbG1JYUlEejZDb00wMEl3dXZGWEp2Q0gwQVZ1bUwydUZrRFdSdG9KZWcyeDdNS01QNHlqTmlteVBYLWU5STdnYkFGR2hJWDZla2wzQTY0ejRidi10?oc=5",
+        "pubDate": "Fri, 18 Dec 2026 09:15:15 GMT",
+        "source": "Yahoo Finance"
       },
       {
         "title": "Japan Declares Its Deflationary Days Over - The New York Times",
@@ -42541,28 +42535,22 @@
         "source": "The New York Times"
       },
       {
+        "title": "BOJ Hikes Rate to Highest Since 1995, Signals More Coming - Bloomberg",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSDd1MEducnAwdXZYVHRYQ2JQUkkwRE1ES1FOQjlMX0l5SlNwRTk1RThuM0NlQVdtSjJQdU5fR3k1YkdhSzNGNlV0OWpSNnBsQ0MwN1dJMmxvU3VxMFdUcjVVTFpSVklJdlRldERkTXoxUHRYRjB3R05QWWxUOW1kbU8zQ00yN3JJa3JFUGgzNXhPcm15MEhPdGJSdmFHZEl1RTF4RFUwNFJFQ0E?oc=5",
+        "pubDate": "Fri, 18 Dec 2026 08:47:51 GMT",
+        "source": "Bloomberg"
+      },
+      {
         "title": "Japan's central bank raises its benchmark interest rate to around 1.5% - ABC News - Breaking News, Latest News and Videos",
         "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaEROeEpJTzlIelJPTURKSTZzY2JLWnBjbXdfUEZnWHZZek5iWVlnZzFtMDRwRDZRSW51WFZSS2o4dWg0N3NPd1hBSmk3LWt5Qk90QXFRb3R6Ym9qQlhVSzV0ckIwYTFnVUo0eUlEZUVkNkZ4M181NVg3VjdES2tpQnAySnpnOVpkTDc5LWVaMHlyRldvbGJkWlRMT3Qzal9DRkJLStIBqgFBVV95cUxQWXJJV2oyVWVuZFphc2hrVVNGMXJ2ZC15ZXlZUEt1R3czZzNhVGdwbG9lTDVEd18xZ29YZnRvbEdlNUhEcm05UHFTQ3dxM1k0amV1UlZWWmlYdk5sek1PRlFka2hNc1MwYlRYN1RJNGFwcDBVemNac1FLelRhbGZaVU04Vk5FaXV4R2VsU2RvTHhrdUFXVFlDQ0MwNzExV3B2ZUpBaGR6Z2FtQQ?oc=5",
         "pubDate": "Fri, 18 Dec 2026 07:43:33 GMT",
         "source": "ABC News - Breaking News, Latest News and Videos"
       },
       {
-        "title": "Bank of Japan walks tightrope between supporting yen, protecting growth - Anadolu Ajans\u0131",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTERQVTAyQlNDX29jWmRSc19iUFB4QXlNUEdsTkxSXzVwTDdURngwYnowT1czS1VKd0doMEw3YVJoYkdmY3l0NktkcUtEeElRal9tVzlLcUltaDJFMVNIOEVmV3NiaHA1VUJoT0UyR0FQOTJrYXhpeVVKSHl6emtDZ0tHZ3dHX09NOERBSG1ONlByeWFwXzZ6MWpjeEZYUzFoUjJNaW5vREg4X0E?oc=5",
-        "pubDate": "Fri, 18 Dec 2026 14:04:11 GMT",
-        "source": "Anadolu Ajans\u0131"
-      },
-      {
-        "title": "Global tightening cycle, led by BOJ and Fed, poses risk to bitcoin (BTC) and gold - CoinDesk",
-        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRFBWYVpOUnI0d0phX0hkSXgwWlgwdGxjVV9VNmxmSnZZelpWNVBQTERLa2JENkI3X1ozNlhGN3c0dTVDVW9XS2FSYmRKUEdBcThGRDhuMU9pNUZtLW16UGFiT0V1V0luT2l1VDExY0pvVzVjc1FlUTkzV19RSVI5eno5X2NPcXpqS2J2RXpQVGhSTWk4TEpJN0hzWklmRGtqRFN0TWoxQ2MzUm9qcjFrNVg3WnZ5QldWQkpnbmxFS3lWOElZUnNMU2dfVUkzRHZTR3ZF?oc=5",
-        "pubDate": "Fri, 18 Dec 2026 12:30:06 GMT",
-        "source": "CoinDesk"
-      },
-      {
-        "title": "Bank of Japan raises interest rate to 31-year high of 1.5% - upi",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVlJqay1BUjdLRnU5YV9OTHN0MDAxNkhOZzAtdWpFelhGY09kMkZnQkxhSkVtZHdITXRtd0FuRWVrNENYbkMtS0JUVGxQNkdYSF84ZC1LMDk1Y0UxeDQ4eFM0dWJlTzUwUUZuWURuNmVaeVU3MHFKdTJ0WF9GX3puX0s1NkR6R3FkZ2JWN3pzaGxjM0tUbFRqb3lFYnJKTFgzSVHSAacBQVVfeXFMTVl6VnFieWF5Tk13bTFGUDI2OENrY1VMZkk3Wk5WQnZYUzNUQUhNcUFHWXRYT28tS093SmZmMTZtal9yMWMzZ0lPbmszZGtDQWlpeXIxT2NMajN2a3k3YWxCR1h3SWxvRXZmVVpXcFVaeVJuSkphSHVoaDRBd05RVUpGb1RXbTJpTktCQjR6aHcxMWtaVnZIaV9XQlpRdDU1alNTMG00eWs?oc=5",
-        "pubDate": "Fri, 18 Dec 2026 19:56:13 GMT",
-        "source": "upi"
+        "title": "Japan's historic rate-hiking year targets inflation - Axios",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1RUjhJcnJfdFlkYzZIZjExc1VrOW5PM01NVVJEaTZaMW42cFpqay1yaC16ckhsQldoNWpFRk94M3RXMWVsTjAtSDYxLV9xVEdFUkMtQWc1WHZLc0c0RHo5UVRRR3dTR2plR29ER21n?oc=5",
+        "pubDate": "Fri, 18 Dec 2026 17:17:36 GMT",
+        "source": "Axios"
       },
       {
         "title": "Bank of Japan increases rates, with two Takaichi picks dissenting - The Japan Times",
@@ -42571,10 +42559,10 @@
         "source": "The Japan Times"
       },
       {
-        "title": "Bank of Japan raises rates to 31-year high, signals more hikes as yen risks mount - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcUZ2RDNfcXZPbkpRem55UzRlSEpneTh0T3JTem02dnRpcXJRMmllY2FlZGc4RG9yeWhzenFocERYdUc5X1h0ZnhaU0hsay1lUFV0UHcxYnhLWFdWMWZBUWd2ZjNTQ09vcXRITVVVYm9pWGMzZW5kNDQzZXpYcmpzM3Q5RlhJTS1FU2NhVU5uTmFmQjFDVjBTWW0yMk5fUzQ?oc=5",
-        "pubDate": "Thu, 17 Dec 2026 21:02:00 GMT",
-        "source": "Reuters"
+        "title": "Bank of Japan raises interest rate to 31-year high of 1.5% - upi",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVlJqay1BUjdLRnU5YV9OTHN0MDAxNkhOZzAtdWpFelhGY09kMkZnQkxhSkVtZHdITXRtd0FuRWVrNENYbkMtS0JUVGxQNkdYSF84ZC1LMDk1Y0UxeDQ4eFM0dWJlTzUwUUZuWURuNmVaeVU3MHFKdTJ0WF9GX3puX0s1NkR6R3FkZ2JWN3pzaGxjM0tUbFRqb3lFYnJKTFgzSVHSAacBQVVfeXFMTVl6VnFieWF5Tk13bTFGUDI2OENrY1VMZkk3Wk5WQnZYUzNUQUhNcUFHWXRYT28tS093SmZmMTZtal9yMWMzZ0lPbmszZGtDQWlpeXIxT2NMajN2a3k3YWxCR1h3SWxvRXZmVVpXcFVaeVJuSkphSHVoaDRBd05RVUpGb1RXbTJpTktCQjR6aHcxMWtaVnZIaV9XQlpRdDU1alNTMG00eWs?oc=5",
+        "pubDate": "Fri, 18 Dec 2026 19:56:13 GMT",
+        "source": "upi"
       },
       {
         "title": "Bank of Japan Joins Ranks of the Normies - Bloomberg",
@@ -42583,16 +42571,16 @@
         "source": "Bloomberg"
       },
       {
-        "title": "BOJ faces tough road ahead navigating hawkish Fed and weak yen - The Japan Times",
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOV1lvZi1leGhwWlJydmpKNkVmbC12QlFOem5xa2t1ellrZXRqMHhQVmN4NHAxZ2taSmRBTUMzU0tYSVVqX2RwdVp4ajJHMTA3cWVyVnZQM19HMm5PUkhDOU5WcDBUNXA5NGY5SmtvQ18zZkl5bmZiTGI3cUctQ014cktiV25KOHBpanl5c1I4eEVwS1k?oc=5",
-        "pubDate": "Sat, 19 Dec 2026 00:21:00 GMT",
-        "source": "The Japan Times"
-      },
-      {
         "title": "BOJ raises interest rates to 31-year high - Yahoo Finance",
         "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQ1d6cmdjRFpvYnZ4SXF4MkduOE16eE9lNFVnUGpWanhaZGNxRnZpYXM5Z2NsVU1YTDdDeUswWG1zWHdoWFdTalRLdXJRLVViVExpWnJhdDNLd0FCXzlqQ2ZUOU1BVmN2ZUZORF9NTUpGcUlmNnBHQmpRQUoxZEVRUTFVMk9QZnR4SzBGSGtfRjlhd0owaTdQNA?oc=5",
         "pubDate": "Fri, 18 Dec 2026 03:00:00 GMT",
         "source": "Yahoo Finance"
+      },
+      {
+        "title": "BOJ faces tough road ahead navigating hawkish Fed and weak yen - The Japan Times",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOV1lvZi1leGhwWlJydmpKNkVmbC12QlFOem5xa2t1ellrZXRqMHhQVmN4NHAxZ2taSmRBTUMzU0tYSVVqX2RwdVp4ajJHMTA3cWVyVnZQM19HMm5PUkhDOU5WcDBUNXA5NGY5SmtvQ18zZkl5bmZiTGI3cUctQ014cktiV25KOHBpanl5c1I4eEVwS1k?oc=5",
+        "pubDate": "Sat, 19 Dec 2026 00:21:00 GMT",
+        "source": "The Japan Times"
       },
       {
         "title": "Bank of Japan set to hike rates to 31-year high, signal more to come - Reuters",
@@ -42601,16 +42589,28 @@
         "source": "Reuters"
       },
       {
+        "title": "Bank of Japan hikes rate by 25 basis points as expected - Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZnFDNDR5NldxNTgwSVVDRXVxbWpTYXdZMUZ1b0xPZGp4ZjhHZVFhU2VfZ19VTDhPQklXSXM0bmhPUC1sc2VId3QxS05NUWFfbUJ5RWFrSXZKeWJxQlowWExHR2c5QTlueHJWOThVeGZGX3otdWNCcmFpX1BSVml0cmt3WWhueE9Ec1g3dmxvMTFmUVU?oc=5",
+        "pubDate": "Fri, 18 Dec 2026 08:18:23 GMT",
+        "source": "Yahoo Finance"
+      },
+      {
         "title": "BOJ raises interest rates to 31-year high - Reuters",
         "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMFQwaFZrcVN3Yk0wTXpJRzZzMlNvdDFqRXUtMnhzMWx3Nzc5R0NsWnZDQVNGUk1feGc5Tl93NWs4SGV0bU5MUEJGbXNqc2lQUFhXOFYzdTUxXzlPVENWRTVOTkgzeTgwNWprMWducU1uVWk2NktIVVpTN2dKQUIxRGU4bWpFUktSM04wYWJoa08?oc=5",
         "pubDate": "Fri, 18 Dec 2026 03:03:58 GMT",
         "source": "Reuters"
       },
       {
-        "title": "Behind Bank of Japan Rate Hikes Sits a Yield Gap Favoring the Dollar - www.stonex.com",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQllkYldHb0pzcktBMWNmOUxFTE1QTFZmZlk4SVNQQ0kwT0JNWVh4OUk1UFpxUGpZNGdkX083MF9iNWttcFdFZ3MwTUdrMTZHWm94MXlmVkFUOXJZdWx1ZjNjRXdqcVo0YWFwWWtFeXl3RHlDWG1iU24yOEdTNVlQUEFZTFQ0SXBnVUVGTmNHUVlNdmlPZ3hVRmJoR3Rfemt5SER6d3llNHhvb3c?oc=5",
-        "pubDate": "Fri, 18 Dec 2026 10:48:00 GMT",
-        "source": "www.stonex.com"
+        "title": "Bank of Japan Governor Ueda's comments at news conference - Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWlZLeTA4cFJWUXJVcC1RZzNTNHZ0aUpEXzlKaXdEMmRaQ3p6OXhMX1BwX21WS01wYjZFeUdVU014NGpseC1FaDFLbEdpY1A2alplNXo2b2tZeXBtR2tTLS11UXVON3lvT1c4M0xLTFB3MFkwczBQeVJrVXEwVFluU1dhcHlRWWlBZFdwNTRYV1VzM3VjaUtIYjNBVXRsOEZl?oc=5",
+        "pubDate": "Fri, 18 Dec 2026 07:36:00 GMT",
+        "source": "Yahoo Finance"
+      },
+      {
+        "title": "BOJ raises key rate to 1.5% in 1st 3-hike year since 1989 - Japan Wire by Kyodo News",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9aNkJCMlBReHhKd2pySVpGREJqNGVlYkNiSzRZVjAwLXhyOWs4RkhrOVhrWFdJUjVTUTRnblYxWkI1VXktUlhhbUJmQTBNa0ptTUlHNDc4VlB4UQ?oc=5",
+        "pubDate": "Fri, 18 Dec 2026 09:55:09 GMT",
+        "source": "Japan Wire by Kyodo News"
       }
     ]
   },
@@ -42761,45 +42761,45 @@
       "label": "Crypto",
       "riskPct": 55.00000000000001,
       "returnPct": 20.0,
-      "weight": 607370.296413198
+      "weight": 608703.9015161844
     }
   ],
   "drift": [
     {
       "label": "Emergency Fund",
-      "current": 0.05349986002555054,
+      "current": 0.053494709251277306,
       "target": 0.1,
-      "driftPts": -4.650013997444947
+      "driftPts": -4.65052907487227
     },
     {
       "label": "Pension Fund",
-      "current": 0.05652377102756609,
+      "current": 0.05651832912200791,
       "target": 0.15,
-      "driftPts": -9.34762289724339
+      "driftPts": -9.348167087799208
     },
     {
       "label": "Debt Funds",
-      "current": 0.20999770833192394,
+      "current": 0.20997749050718575,
       "target": 0.2,
-      "driftPts": 0.9997708331923927
+      "driftPts": 0.9977490507185743
     },
     {
       "label": "Indian Equity",
-      "current": 0.08627845172811456,
+      "current": 0.08627014514882103,
       "target": 0.15,
-      "driftPts": -6.3721548271885435
+      "driftPts": -6.372985485117896
     },
     {
       "label": "Foreign Equity",
-      "current": 0.5498483521502954,
+      "current": 0.5497954147268128,
       "target": 0.35,
-      "driftPts": 19.98483521502954
+      "driftPts": 19.979541472681284
     },
     {
       "label": "Crypto",
-      "current": 0.04385185673654957,
+      "current": 0.04394391124389531,
       "target": 0.05,
-      "driftPts": -0.614814326345043
+      "driftPts": -0.6056088756104694
     }
   ],
   "targetAllocation": {
@@ -42814,8 +42814,8 @@
     {
       "name": "Financial Independence (25x annual expenses)",
       "target": 48115500.0,
-      "current": 15945074.44389264,
-      "progressPct": 0.33139163978120645
+      "current": 15946408.048995625,
+      "progressPct": 0.3314193565274314
     }
   ],
   "contributionsForecast": {
